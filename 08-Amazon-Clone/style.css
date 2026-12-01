@@ -199,6 +199,141 @@ footer {
     .nav-box {
         font-size: 12px;
     }
+
+    .nav-location {
+        justify-self: end;
+    }
+
+    .search-bar {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        width: 100%;
+        max-width: none;
+    }
+
+    .nav-account {
+        grid-column: 1;
+        grid-row: 3;
+    }
+
+    .nav-orders {
+        display: none;
+    }
+
+    .nav-cart {
+        grid-column: 2;
+        grid-row: 3;
+        justify-self: end;
+    }
+
+    .nav-wishlist {
+        grid-column: 1 / -1;
+        grid-row: 4;
+        justify-self: start;
+    }
+
+    .sub-navbar {
+        overflow-x: auto;
+        gap: 15px;
+
+        padding: 0 12px;
+        scrollbar-width: none;
+    }
+
+    .sub-navbar::-webkit-scrollbar {
+        display: none;
+    }
+
+    .sub-navbar a {
+        font-size: 12px;
+    }
+
+    .hero > img {
+        min-height: 190px;
+        object-fit: cover;
+    }
+
+    .hero-message {
+        width: 94%;
+        bottom: -45px;
+
+        padding: 10px;
+        font-size: 12px;
+    }
+
+    .shopping-section {
+        padding: 65px 12px 25px;
+    }
+
+    .shopping-grid,
+    .wishlist-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .product-card {
+        padding: 14px 11px;
+    }
+
+    .product-card h2 {
+        font-size: 16px;
+        min-height: 42px;
+    }
+
+    .product-card img {
+        height: 180px;
+        margin-bottom: 12px;
+    }
+
+    .product-card a {
+        font-size: 12px;
+    }
+
+    .wishlist-btn {
+        font-size: 11px;
+        padding: 7px 9px;
+    }
+
+    .wishlist-section {
+        padding: 20px 12px 30px;
+    }
+
+    .wishlist-header {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .wishlist-header h2 {
+        font-size: 21px;
+    }
+
+    .wishlist-item {
+        padding: 11px;
+    }
+
+    .wishlist-item img {
+        height: 140px;
+    }
+
+    .wishlist-item h3 {
+        font-size: 14px;
+    }
+
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px 20px;
+        padding: 35px 22px;
+    }
+
+    .footer-column h3 {
+        font-size: 14px;
+    }
+
+    .footer-column a {
+        font-size: 12px;
+    }
+
 }
 
 /* MOBILE */
@@ -303,4 +438,9 @@ footer {
         grid-template-columns: 1fr;
         padding: 25px;
     }
+
+}
+
+[hidden] {
+  display: none !important;
 }

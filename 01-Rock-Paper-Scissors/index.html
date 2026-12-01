@@ -1,28 +1,45 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+    <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rock-Paper-Scissors</title>
-    <link rel="stylesheet" href="script.css">
+    <meta name="description" content="Explore Rock-Paper-Scissors in the 51 Web Projects collection. Discover this hands-on web development project and its features.">
+    <link rel="stylesheet" href="style.css">
+
+    <script>
+        (function () {
+            var theme;
+            try { theme = localStorage.getItem("theme"); } catch (e) { }
+            if (theme !== "light" && theme !== "dark") {
+                theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+            }
+            document.documentElement.setAttribute("data-theme", theme);
+        })();
+    </script>
 </head>
+
 <body>
     <h1>Rock Paper Scissors</h1>
+    <button id="theme-toggle" type="button" aria-label="Switch to dark mode">🌙</button>
+
     <div class="choices">
-        <div class="choice" id="rock">
-            <img src="./images/rock.png">
+        <div class="choice" id="rock" aria-keyshortcuts="R">
+            <img src="./images/rock.png" alt="Rock" decoding="async">
         </div>
-        <div class="choice" id="paper">
-            <img src="./images/paper.png">
+        <div class="choice" id="paper" aria-keyshortcuts="P">
+            <img src="./images/paper.png" alt="Paper" decoding="async">
         </div>
-        <div class="choice" id="scissors">
-            <img src="./images/scissors.png">
+        <div class="choice" id="scissors" aria-keyshortcuts="S">
+            <img src="./images/scissors.png" alt="Scissors" decoding="async">
         </div>
     </div>
     <div class="score-board">
         <div class="score">
             <p id="user-score">0</p>
-            <p>user</p>
+            <p>You</p>
         </div>
         <div class="score">
             <p id="computer-score">0</p>
@@ -31,8 +48,18 @@
     </div>
 
     <div class="msg-container">
-        <p id="msg">Play Your Move</p>
+        <div class="reset-container">
+    <button id="reset-btn" type="button" aria-label="Reset game">
+        <span class="reset-icon">↻</span>
+        <span>Reset Game</span>
+    </button>
+</div>
+        <p id="msg">Pick your Move !</p>
+        
     </div>
+
+    <p class="shortcut-hint">Tip: press <kbd>R</kbd>, <kbd>P</kbd> or <kbd>S</kbd> to play</p>
     <script src="app.js"></script>
 </body>
+
 </html>
