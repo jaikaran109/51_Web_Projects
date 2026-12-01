@@ -1,22 +1,31 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Amazon Clone</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
+    <!-- NAVBAR -->
     <div id="navbar">
 
         <div id="logo">
-            <img src="image/amazon_logo.png" alt="">
+            <img src="image/amazon_logo.png" alt="Amazon Logo">
         </div>
 
         <div id="location">
             Deliver to India
         </div>
+
+        <!-- HAMBURGER BUTTON -->
+        <button id="hamburger" aria-label="Toggle navigation menu">
+            ☰
+        </button>
 
         <div id="search">
 
@@ -26,7 +35,7 @@
 
             <input type="text" placeholder="Search Amazon">
 
-            <button>🔍</button>
+            <button aria-label="Search">🔍</button>
 
         </div>
 
@@ -46,6 +55,7 @@
 
     </div>
 
+    <!-- NAVIGATION PANEL -->
     <div id="panel">
 
         <a href="">All</a>
@@ -57,70 +67,75 @@
 
     </div>
 
+    <!-- HERO SECTION -->
     <div id="hero">
-        <img src="image/hero_image.jpg" alt="">
+        <img src="image/hero_image.jpg" alt="Amazon Shopping Offers">
     </div>
 
+    <!-- MESSAGE -->
     <div id="msg">
         You are on amazon.com. You can also shop on Amazon India.
     </div>
 
+    <!-- SHOPPING SECTION -->
     <div id="shopping">
 
         <div class="box">
             <h2>Clothes</h2>
-            <img src="image/box1_image.jpg">
+            <img src="image/box1_image.jpg" alt="Clothes">
             <a href="">see more</a>
         </div>
 
         <div class="box">
             <h2>Health & Personal Care</h2>
-            <img src="image/box2_image.jpg">
+            <img src="image/box2_image.jpg" alt="Health and Personal Care">
             <a href="">see more</a>
         </div>
 
         <div class="box">
             <h2>Furniture</h2>
-            <img src="image/box3_image.jpg">
+            <img src="image/box3_image.jpg" alt="Furniture">
             <a href="">see more</a>
         </div>
 
         <div class="box">
             <h2>Electronics</h2>
-            <img src="image/box4_image.jpg">
+            <img src="image/box4_image.jpg" alt="Electronics">
             <a href="">see more</a>
         </div>
 
         <div class="box">
             <h2>Beauty Picks</h2>
-            <img src="image/box5_image.jpg">
+            <img src="image/box5_image.jpg" alt="Beauty Products">
             <a href="">see more</a>
         </div>
 
         <div class="box">
             <h2>Pet Care</h2>
-            <img src="image/box6_image.jpg">
+            <img src="image/box6_image.jpg" alt="Pet Care">
             <a href="">see more</a>
         </div>
 
         <div class="box">
             <h2>New Arrival in Toys</h2>
-            <img src="image/box7_image.jpg">
+            <img src="image/box7_image.jpg" alt="Toys">
             <a href="">see more</a>
         </div>
 
         <div class="box">
             <h2>Discover Fashion Trends</h2>
-            <img src="image/box8_image.jpg">
+            <img src="image/box8_image.jpg" alt="Fashion Trends">
             <a href="">see more</a>
         </div>
 
     </div>
 
-    <div id="back">
+    <!-- BACK TO TOP -->
+    <div id="back" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
         Back to Top
     </div>
 
+    <!-- FOOTER -->
     <footer>
 
         <div class="foot-panel">
@@ -156,5 +171,9 @@
 
     </footer>
 
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
 </body>
+
 </html>

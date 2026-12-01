@@ -1,160 +1,306 @@
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:Arial;
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
 }
 
-#navbar{
-    height:60px;
-    background:#131921;
-    color:white;
-    display:flex;
-    align-items:center;
-    gap:20px;
-    padding:0 20px;
+/* NAVBAR */
+#navbar {
+    min-height: 60px;
+    background: #131921;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 0 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
 }
 
-#logo{
-    width:130px;
-    height:50px;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    cursor:pointer;
+#logo {
+    width: 130px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
 }
 
-#logo img{
-    width:100%;
-    height:auto;
+#logo img {
+    width: 100%;
+    height: auto;
 }
 
-#search{
-    flex:1;
-    max-width:850px;
-    display:flex;
+/* HAMBURGER MENU */
+#hamburger {
+    display: none;
+    background: transparent;
+    color: white;
+    border: none;
+    font-size: 25px;
+    cursor: pointer;
 }
 
-#search select{
-    width:60px;
+/* LOCATION */
+#location {
+    white-space: nowrap;
 }
 
-#search input{
-    width:100%;
-    border:none;
-    padding:10px;
+/* SEARCH */
+#search {
+    flex: 1;
+    max-width: 850px;
+    display: flex;
 }
 
-#search button{
-    width:50px;
-    background:#febd68;
-    border:none;
+#search select {
+    width: 60px;
 }
 
-#panel{
-    height:40px;
-    background:#232f3e;
-    display:flex;
-    align-items:center;
-    gap:25px;
-    padding-left:20px;
+#search input {
+    width: 100%;
+    min-width: 0;
+    border: none;
+    padding: 10px;
 }
 
-#panel a{
-    color:white;
-    text-decoration:none;
+#search button {
+    width: 50px;
+    background: #febd68;
+    border: none;
+    cursor: pointer;
 }
 
-#hero{
-    width:100%;
+.nav-box {
+    white-space: nowrap;
 }
 
-#hero img{
-    width:100%;
-    display:block;
+#cart {
+    white-space: nowrap;
 }
 
-#msg{
-    width:95%;
-    margin:auto;
-    background:white;
-    text-align:center;
-    padding:10px;
-    margin-top:-60px;
-    position:relative;
-    z-index:10;
+/* PANEL */
+#panel {
+    min-height: 40px;
+    background: #232f3e;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 10px 20px;
 }
 
-#shopping{
-    display:flex;
-    flex-wrap:wrap;
-    justify-content:space-evenly;
-    background:#e3e6e6;
-    padding:20px;
+#panel a {
+    color: white;
+    text-decoration: none;
 }
 
-.box{
-    width:23%;
-    background:white;
-    padding:20px;
-    margin-top:20px;
+/* HERO */
+#hero {
+    width: 100%;
+    overflow: hidden;
 }
 
-.box img{
-    width:100%;
-    height:280px;
-    object-fit:cover;
-    margin:15px 0;
+#hero img {
+    width: 100%;
+    height: 400px;
+    display: block;
+    object-fit: cover;
+    object-position: center;
 }
 
-.box a{
-    color:#007185;
-    text-decoration:none;
+/* MESSAGE */
+#msg {
+    width: 95%;
+    margin: auto;
+    background: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: -60px;
+    position: relative;
+    z-index: 10;
 }
 
-#back{
-    height:50px;
-    background:#37475a;
-    color:white;
-    display:flex;
-    align-items:center;
-    justify-content:center;
+/* SHOPPING */
+#shopping {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background: #e3e6e6;
+    padding: 20px;
 }
 
-footer{
-    background:#232f3e;
-    color:white;
+.box {
+    width: 23%;
+    background: white;
+    padding: 20px;
+    margin-top: 20px;
 }
 
-.foot-panel{
-    display:flex;
-    justify-content:space-evenly;
-    padding:40px 0;
+.box img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    margin: 15px 0;
 }
 
-.foot-panel p{
-    margin-top:10px;
+.box a {
+    color: #007185;
+    text-decoration: none;
 }
 
-@media(max-width:900px){
-    .box{
-        width:48%;
+/* BACK TO TOP */
+#back {
+    height: 50px;
+    background: #37475a;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    background: #232f3e;
+    color: white;
+}
+
+.foot-panel {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    padding: 40px;
+}
+
+.foot-panel p {
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+    .box {
+        width: 48%;
+    }
+
+    #navbar {
+        gap: 12px;
+        padding: 0 12px;
+    }
+
+    #logo {
+        width: 100px;
+    }
+
+    .nav-box {
+        font-size: 12px;
     }
 }
 
-@media(max-width:600px){
-    #navbar{
-        flex-wrap:wrap;
-        height:auto;
-        padding:10px;
+/* MOBILE */
+@media (max-width: 767px) {
+
+    #navbar {
+        flex-wrap: wrap;
+        height: auto;
+        padding: 10px;
+        gap: 10px;
     }
 
-    #search{
-        width:100%;
-        margin-top:10px;
+    #logo {
+        width: 100px;
     }
 
-    .box{
-        width:100%;
+    #hamburger {
+        display: block;
+    }
+
+    #location {
+        font-size: 12px;
+    }
+
+    .nav-box {
+        font-size: 11px;
+    }
+
+    #cart {
+        font-size: 13px;
+    }
+
+    #search {
+        width: 100%;
+        max-width: 100%;
+        flex: 0 0 100%;
+        order: 10;
+    }
+
+    #panel {
+        display: none;
+        height: auto;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        padding: 15px 20px;
+    }
+
+    #panel.active {
+        display: flex;
+    }
+
+    #hero img {
+        height: 220px;
+        object-fit: cover;
+    }
+
+    #msg {
+        margin-top: -20px;
+        font-size: 13px;
+    }
+
+    .box {
+        width: 100%;
+    }
+
+    .foot-panel {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 25px 15px;
+        gap: 25px;
+    }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 480px) {
+
+    #logo {
+        width: 85px;
+    }
+
+    #navbar {
+        gap: 8px;
+    }
+
+    .nav-box {
+        font-size: 10px;
+    }
+
+    #hero img {
+        height: 180px;
+    }
+
+    #shopping {
+        padding: 10px;
+    }
+
+    .box {
+        padding: 15px;
+    }
+
+    .foot-panel {
+        grid-template-columns: 1fr;
+        padding: 25px;
     }
 }
