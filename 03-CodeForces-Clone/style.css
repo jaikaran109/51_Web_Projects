@@ -1,421 +1,401 @@
-*{
-    margin : 0%;
-    padding : 0%;
-    box-sizing  : border-box;
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
     font-family: Verdana, Geneva, sans-serif;
 }
 
-html,body{
-    height : 100%;
-    width : 100%;
-}
-
-body{
-    width: 95%;
-    margin-left: 25px;
-
-}
-
-#main{
-    height: 100%;
+html, body {
+    min-height: 100%;
     width: 100%;
 }
 
-#headings{
-    height: 10%;
+body {
+    width: 95%;
+    margin: 0 auto;
+}
+
+#main {
+    min-height: 100vh;
+    width: 100%;
+}
+
+#headings {
+    min-height: 80px;
     width: 100%;
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
 
-#logo img{
+#logo img {
     width: 50%;
     margin-left: 10px;
 }
 
-#right-section{
+#right-section {
     display: flex;
     align-items: center;
     margin-right: 10px;
     flex-direction: column;
 }
 
-#icons{
+#icons {
     display: flex;
     align-items: center;
     justify-content: center;
 }
 
-#icons img{
+#icons img {
     padding: 5px;
 }
 
-#header{
+#header {
     margin-top: 5px;
     padding: 10px;
     display: flex;
-    border : 1px solid grey;
+    border: 1px solid grey;
     align-items: center;
     justify-content: space-between;
     border-radius: 5px;
     width: 100%;
+    gap: 12px;
 }
 
-#texts{
+#texts {
     display: flex;
     align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
 }
 
-#texts a{
+#texts a {
     color: black;
     text-decoration: none;
-    margin-left : 10px;
-
+    font-size: 13px;
 }
 
-#content{
+#texts a:hover {
+    color: #1890ff;
+    text-decoration: underline;
+}
+
+#search {
+    padding: 5px 8px;
     display: flex;
-    justify-content: center;
-    align-items: flex-start;
-    margin-top: 15px;
-
+    align-items: center;
+    gap: 6px;
+    border: 1px solid gray;
+    width: 180px;
+    background-color: #f1efef;
+    border-radius: 5px;
+    flex-shrink: 0;
 }
 
-#informations{
+#search input {
+    border: none;
+    outline: none;
+    width: 100%;
+    background-color: transparent;
+}
+
+#search:focus-within {
+    border-color: #1890ff;
+}
+
+#content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    margin-top: 15px;
+}
+
+#informations {
     width: 75%;
     border-radius: 5px;
     border-left: 5px solid grey;
     padding-left: 15px;
 }
 
-#informations h2{
+#informations h2 {
     margin-top: 20px;
     font-size: 25px;
     font-weight: lighter;
     color: rgba(23, 98, 210, 0.896);
 }
 
-#Neta{
+#Neta {
     display: flex;
     justify-content: center;
     margin-top: 10px;
 }
 
-#Neta img{
+#Neta img {
     margin-top: 10px;
     width: 350px;
+    max-width: 100%;
 }
 
-#spectral{
+#spectral {
     margin-top: 30px;
     display: flex;
     align-items: flex-start;
+    gap: 15px;
 }
 
-#spectral-logo img{
-    width: 400px;
+#spectral-logo img {
+    width: 100%;
+    max-width: 400px;
     margin-top: 50px;
-
 }
 
-#spectral-content{
+#spectral-content {
     width: 60%;
 }
 
-#btn-box{
+#btn-box {
     display: flex;
     justify-content: center;
     margin: 30px;
 }
 
-#apply-btn{
+#apply-btn {
     padding: 10px 13px;
     background-color: aqua;
     border: none;
     font-weight: bold;
+    cursor: pointer;
 }
 
-#rankings{
-    width: 20%;
+/* Common sidebar cards */
+#rankings {
+    width: 25%;
     display: flex;
     flex-direction: column;
     align-items: stretch;
 }
 
-
-#pay-attention{
+#pay-attention,
+#user-card,
+#top-rated,
+#top-contributors,
+#find-user {
     margin-top: 20px;
     border: 1px solid gray;
     border-radius: 8px;
     overflow: hidden;
 }
 
-#pay-heading{
+#pay-heading,
+#user-heading,
+#top-heading,
+#contributors-heading,
+#find-heading {
     padding: 10px;
     border-bottom: 1px solid gray;
-
     color: #3b5998;
-    font-weight: bold;
     font-size: 18px;
+    font-weight: bold;
 }
 
-#pay-content{
+#pay-content {
     padding: 20px;
-
     display: flex;
     flex-direction: column;
     align-items: center;
 }
 
-#pay-content h2{
+#pay-content h2 {
     color: #3b5998;
     font-size: 18px;
 }
 
-#pay-content a{
+#pay-content a {
     color: blue;
     font-size: 16px;
 }
 
-#days{
+#days {
     margin-top: 5px;
     color: gray;
     font-size: 18px;
 }
 
-#register{
+#register {
     margin-top: 10px;
     font-weight: bold;
 }
 
-#extra{
+#extra {
     margin-top: 5px;
     color: gray;
     font-size: 14px;
 }
 
-#user-card{
-    margin-top: 20px;
-    border: 1px solid gray;
-    border-radius: 8px;
-    overflow: hidden;
-}
-
-#user-heading{
-    padding: 10px;
-    border-bottom: 1px solid gray;
-
-    color: #3b5998;
-    font-size: 18px;
-    font-weight: bold;
-}
-
-#user-content{
+#user-content {
     padding: 15px;
-
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
+    gap: 8px;
 }
 
-#user-left p{
+#user-left p {
     margin-top: 8px;
-    font-size: 18px;
+    font-size: 15px;
 }
 
-#user-left ul{
+#user-left ul {
     margin-top: 12px;
     margin-left: 18px;
 }
 
-#user-left li{
+#user-left li {
     margin-top: 5px;
 }
 
-#user-left a{
+#user-left a {
     color: blue;
 }
 
-#user-right{
+#user-right {
     text-align: center;
 }
 
-#user-right img{
+#user-right img {
     width: 100px;
+    max-width: 100%;
 }
 
-#user-right h3{
+#user-right h3 {
     margin-top: 5px;
     color: gray;
 }
 
-
-#top-rated{
-    margin-top: 20px;
-
-    border: 1px solid gray;
-    border-radius: 8px;
-    overflow: hidden;
-}
-
-#top-heading{
-    padding: 10px;
-
-    border-bottom: 1px solid gray;
-
-    color: #3b5998;
-    font-size: 18px;
-    font-weight: bold;
-}
-
-table{
+table {
     width: 100%;
     border-collapse: collapse;
 }
 
-th,td{
+th, td {
     border: 1px solid #c5c5c5;
     padding: 8px;
     text-align: center;
+    overflow-wrap: anywhere;
 }
 
-th{
-    font-size: 18px;
+th {
+    font-size: 15px;
 }
 
-.red{
+.red {
     color: red;
     font-weight: bold;
 }
 
-#bottom-links{
-    padding: 10px;
+.orange {
+    color: orange;
+    font-weight: bold;
+}
 
+.blue {
+    color: blue;
+    font-weight: bold;
+}
+
+#bottom-links {
+    padding: 10px;
     display: flex;
     align-items: center;
     gap: 5px;
 }
 
-#bottom-links a{
+#bottom-links a {
     color: blue;
 }
 
-#top-contributors{
-    margin-top: 20px;
-
-    border: 1px solid gray;
-    border-radius: 8px;
-
-    overflow: hidden;
-}
-
-#contributors-heading{
+#contributors-bottom {
     padding: 10px;
-
-    border-bottom: 1px solid gray;
-
-    color: #3b5998;
-    font-size: 18px;
-    font-weight: bold;
-}
-
-#top-contributors table{
-    width: 100%;
-    border-collapse: collapse;
-}
-
-#top-contributors th,
-#top-contributors td{
-    border: 1px solid #c5c5c5;
-
-    padding: 8px;
-
-    text-align: center;
-}
-
-#top-contributors th{
-    font-size: 18px;
-}
-
-.red{
-    color: red;
-    font-weight: bold;
-}
-
-.orange{
-    color: orange;
-    font-weight: bold;
-}
-
-.blue{
-    color: blue;
-    font-weight: bold;
-}
-
-#contributors-bottom{
-    padding: 10px;
-
     display: flex;
     justify-content: flex-end;
 }
 
-#contributors-view{
+#contributors-view {
     color: blue;
 }
 
-#find-user{
-    margin-top: 20px;
-
-    border: 1px solid gray;
-    border-radius: 8px;
-
-    overflow: hidden;
-}
-
-#find-heading{
-    padding: 10px;
-
-    border-bottom: 1px solid gray;
-
-    color: #3b5998;
-    font-size: 18px;
-    font-weight: bold;
-}
-
-#find-content{
+#find-content {
     padding: 20px;
-
     display: flex;
     flex-direction: column;
     align-items: center;
 }
 
-#handle-box{
+#handle-box {
     display: flex;
-    align-items: center;
-    gap: 10px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    width: 100%;
 }
 
-#handle-box label{
-    font-size: 18px;
+#handle-box label {
+    font-size: 15px;
 }
 
-#handle-box input{
-    width: 180px;
-    padding: 4px;
-
+#handle-box input {
+    width: 100%;
+    padding: 8px;
     outline: none;
+    border: 1px solid gray;
+    border-radius: 4px;
 }
 
-#find-btn{
-    margin-top: 20px;
+#handle-box input:focus {
+    border-color: #1890ff;
+    box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.15);
+}
 
-    padding: 5px 18px;
-
-    font-size: 18px;
-
+#find-btn {
+    margin-top: 15px;
+    padding: 8px 22px;
+    font-size: 16px;
     cursor: pointer;
+    border: none;
+    border-radius: 4px;
+    background-color: #1890ff;
+    color: white;
+}
+
+#find-btn:hover {
+    background-color: #096dd9;
+}
+
+#user-result {
+    width: 100%;
+    margin-top: 15px;
+    overflow-wrap: anywhere;
+}
+
+.result-message {
+    padding: 12px;
+    border-radius: 5px;
+}
+
+.result-message.success {
+    background: #e6f7e6;
+    color: #176b2c;
+}
+
+.result-message.error {
+    background: #fff1f0;
+    color: #cf1322;
+}
+
+.result-message p {
+    margin-top: 6px;
 }
 
 .visually-hidden {
@@ -430,313 +410,178 @@ th{
     border: 0;
 }
 
-/* =========================================
-   1. Page width and spacing
-   ========================================= */
-
-html {
-    min-height: 100%;
-    width: 100%;
-}
-
-body {
-    width: auto;
-    max-width: 100%;
-    margin: 0 16px;
-}
-
-#main {
-    width: 100%;
-    min-width: 0;
-}
-
-/* =========================================
-   2. Header layout
-   ========================================= */
-
-#headings {
-    min-height: 80px;
-    height: auto;
-    gap: 16px;
-}
-
-#logo {
-    min-width: 0;
-}
-
-#logo img {
-    display: block;
-    width: 400px;
-    max-width: 100%;
-    height: auto;
-}
-
-#right-section {
-    flex-shrink: 0;
-}
-
-/* =========================================
-   3. Navigation and search bar
-   ========================================= */
-
-#header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    width: 100%;
-    min-width: 0;
-    flex-wrap: wrap;
-    gap: 12px;
-    padding: 12px;
-    border: 1px solid grey;
-}
-
-#texts {
-    display: flex;
-    flex: 1 1 650px;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 10px 14px;
-    min-width: 0;
-}
-
-#texts a {
-    margin-left: 0;
-    white-space: nowrap;
-}
-
-#search {
-    display: flex;
-    flex: 0 1 230px;
-    align-items: center;
-    gap: 8px;
-    width: 230px;
-    min-width: min(180px,100%);
-    padding: 8px 10px;
-    border: 1px solid #999;
-    border-radius: 5px;
-    background-color: #f1efef;
-}
-
-/* Hide the accessible label visually, not from screen readers. */
-#search label.visually-hidden {
-    position: absolute !important;
-    width: 1px !important;
-    height: 1px !important;
-    padding: 0 !important;
-    margin: -1px !important;
-    overflow: hidden !important;
-    clip: rect(0, 0, 0, 0) !important;
-    clip-path: inset(50%) !important;
-    white-space: nowrap !important;
-    border: 0 !important;
-}
-
-#contest-search {
-    display: block;
-    flex: 1 1 0;
-    width: 0;
-    min-width: 0;
-    padding: 4px 0;
-    border: none;
-    outline: none;
-    background: transparent;
-    font: inherit;
-}
-
-#contest-search:focus {
-    outline: 2px solid #3978d4;
+#texts a:focus-visible,
+button:focus-visible {
+    outline: 2px solid #1890ff;
     outline-offset: 3px;
 }
 
-#contest-search::placeholder {
-    color: #666;
-    opacity: 1;
-}
-
-/* =========================================
-   4. Main content and sidebar
-   ========================================= */
-
-#content {
+/* Reusable content classes */
+.article-meta {
     display: flex;
-    align-items: flex-start;
-    justify-content: space-between;
-    gap: 24px;
-    width: 100%;
-    margin-top: 15px;
+    align-items: center;
+    margin-top: 5px;
 }
 
-#informations {
-    flex: 1 1 0;
-    width: auto;
-    min-width: 0;
+.article-author {
+    color: rgb(243, 172, 41);
+    margin-left: 5px;
 }
 
-#rankings {
-    flex: 0 1 320px;
-    width: 25%;
-    min-width: 0;
-}
-
-#informations img {
-    max-width: 100%;
+.article-flag {
+    width: 20px;
     height: auto;
+    margin-left: 5px;
 }
 
-#Neta img {
-    width: min(350px, 100%);
-}
-
-#spectral {
-    gap: 16px;
-    flex-wrap: wrap;
-}
-
-#spectral-content {
-    flex: 1 1 250px;
-    min-width: 0;
-}
-
-#spectral-logo {
-    flex: 1 1 200px;
-    min-width: 0;
-}
-
-#spectral-logo img {
-    display: block;
-    width: min(400px, 100%);
-    max-width: 400px;
-    height: 200px;
-    object-fit: contain;
-    margin-top: 20px;
-}
-
-/* Keep tables inside the sidebar. */
-#top-rated,
-#top-contributors,
-#user-card,
-#pay-attention,
-#find-user {
-    width: 100%;
-    min-width: 0;
-}
-
-#top-rated table,
-#top-contributors table {
-    table-layout: auto;
-    overflow-wrap: anywhere;
-}
-
-#user-content {
-    flex-wrap: wrap;
-    gap: 12px;
-}
-
-#user-left,
-#user-right {
-    min-width: 0;
-}
-
-/* =========================================
-   5. Search result messages
-   ========================================= */
-
-#contest-empty,
-#find-result {
-    overflow-wrap: anywhere;
-    line-height: 1.5;
-}
-
-.command-history {
+.article-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
     margin-top: 10px;
-    padding-left: 18px;
-    list-style: disc;
-    color: #333;
-    font-size: 0.9rem;
-    line-height: 1.6;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, sans-serif;
 }
 
-.command-history li {
-    margin-bottom: 4px;
+.article-paragraph {
+    margin-top: 30px;
 }
 
-/* =========================================
-   6. Tablet layout
-   ========================================= */
+.article-list {
+    margin-top: 20px;
+    margin-left: 35px;
+}
 
+.article-list li {
+    margin-top: 5px;
+}
+
+.article-bold {
+    font-weight: bold;
+}
+
+.author-blue {
+    color: blue;
+}
+
+.author-red {
+    color: red;
+}
+
+.author-green {
+    color: rgb(77, 220, 29);
+}
+
+.author-orange {
+    color: rgb(227, 140, 48);
+}
+
+.author-pink {
+    color: rgb(227, 40, 181);
+}
+
+.author-cyan {
+    color: rgb(126, 197, 217);
+}
+
+.score-text {
+    margin-top: 30px;
+    font-weight: 500;
+    font-family: 'Franklin Gothic Medium', Arial, sans-serif;
+}
+
+.editorial-link {
+    color: skyblue;
+}
+
+.winner-list {
+    margin-top: 30px;
+}
+
+.winner-list li {
+    margin-left: 40px;
+    font-weight: bold;
+}
+
+.sponsor-title {
+    color: aqua;
+}
+
+.full-text-link {
+    display: inline-block;
+    margin-top: 30px;
+}
+
+/* Responsive */
 @media (max-width: 1000px) {
     #content {
-        gap: 16px;
+        gap: 15px;
+    }
+
+    #informations {
+        width: 68%;
     }
 
     #rankings {
-        flex-basis: 280px;
         width: 32%;
     }
 
     #texts {
-        flex-basis: 100%;
-    }
-
-    #search {
-        flex: 1 1 220px;
-        width: auto;
-        max-width: 100%;
+        gap: 7px;
     }
 }
 
-/* =========================================
-   7. Mobile layout
-   ========================================= */
-
-@media (max-width: 700px) {
+@media (max-width: 768px) {
     body {
-        margin: 0 10px;
-    }
-
-    #headings {
-        flex-wrap: wrap;
-        padding: 10px 0;
-    }
-
-    #logo img {
-        width: min(280px, 100%);
-        margin-left: 0;
-    }
-
-    #right-section {
-        margin-right: 0;
+        width: 98%;
     }
 
     #header {
+        flex-direction: column;
         align-items: stretch;
-        padding: 10px;
     }
 
     #texts {
-        flex: 1 1 100%;
         gap: 12px;
-    }
-
-    #texts a {
-        font-size: 14px;
-    }
-
-    #search {
-        flex: 1 1 100%;
-        width: 100%;
     }
 
     #content {
         flex-direction: column;
-        gap: 24px;
     }
 
     #informations,
     #rankings {
         width: 100%;
-        flex: 1 1 auto;
+    }
+
+    #spectral {
+        flex-direction: column;
+    }
+
+    #spectral-content {
+        width: 100%;
+    }
+
+    #spectral-logo img {
+        margin-top: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    #headings {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    #logo img {
+        width: 140px;
+    }
+
+    #texts {
+        gap: 10px;
+    }
+
+    #texts a {
+        font-size: 11px;
     }
 
     #informations {
@@ -744,240 +589,23 @@ body {
     }
 
     #informations h2 {
-        font-size: 22px;
-        overflow-wrap: anywhere;
+        font-size: 20px;
     }
 
-    #spectral {
-        flex-direction: column;
-    }
-
-    #spectral-content,
-    #spectral-logo {
+    #Neta img {
         width: 100%;
-        flex-basis: auto;
     }
 
-    #spectral-logo img {
-        margin-top: 10px;
-    }
-
-    #handle-box {
+    #user-content {
         flex-wrap: wrap;
     }
 
-    #handle-box input {
-        width: 100%;
-        min-width: 0;
-    }
-
-    #top-rated,
-    #top-contributors {
-        overflow-x: auto;
-    }
-
-    table {
+    #user-left p {
         font-size: 13px;
     }
 
-    th,
-    td {
-        padding: 6px 4px;
-    }
-}
-body {
-    font-family: Verdana, Geneva, sans-serif;
-    color: #000;
-}
-
-#texts a {
-    color: black;
-    text-decoration: none;
-}
-/* Announcement content utility classes */
-.announcement-spacing {
-    margin-top: 30px;
-}
-
-.announcement-list-spacing {
-    margin-top: 20px;
-}
-
-.announcement-item-spacing {
-    margin-top: 5px;
-}
-
-.announcement-bold {
-    font-weight: bold;
-}
-.announcement-participant {
-    margin-left: 40px;
-    font-weight: bold;
-}
-
-.announcement-list-indent {
-    margin-left: 35px;
-}
-/* Announcement author and heading */
-.announcement-author-meta {
-    display: flex;
-    margin-top: 5px;
-}
-
-.announcement-author {
-    color: rgb(243, 172, 41);
-    margin-left: 5px;
-}
-
-.announcement-greeting {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin-top: 10px;
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri,
-        'Trebuchet MS', sans-serif;
-}
-
-.announcement-featured-names {
-    font-weight: bold;
-    color: brown;
-}
-
-.announcement-score-distribution {
-    font-weight: 500;
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial,
-        sans-serif;
-}
-
-.announcement-editorial {
-    color: skyblue;
-}
-
-.announcement-sponsor-title {
-    color: aqua;
-}
-
-/* Job roles and closing announcement */
-.announcement-role-item {
-    margin-top: 10px;
-    margin-left: 40px;
-}
-
-.announcement-list-indent-wide {
-    margin-left: 40px;
-}
-
-.announcement-closing {
-    font-weight: bold;
-    margin-top: 30px;
-}
-
-.announcement-link-spacing {
-    display: inline-block;
-    margin-top: 30px;
-}
-.contest-empty {
-    margin-top: 16px;
-    font-weight: bold;
-}
-
-.find-result {
-    margin-top: 12px;
-}
-/* Reserve space for lazy-loaded Codeforces media to avoid layout shifts. */
-.announcement-author-meta img { width: 16px; height: 12px; flex: 0 0 auto; }
-#user-right img { width: 100px; height: 100px; object-fit: cover; }
-
-/* Reserve intrinsic space for lazy-loaded images before they finish loading. */
-#Neta img {
-    width: min(350px, 100%);
-    height: 197px;
-    object-fit: contain;
-}
-#spectral-logo img {
-    width: min(400px, 100%);
-    height: 200px;
-    object-fit: contain;
-}
-#user-right img {
-    width: 100px;
-    height: 100px;
-    object-fit: cover;
-}
-
-
-
-/* =========================================
-   8. Responsive tables
-   ========================================= */
-
-.table-responsive {
-    width: 100%;
-    max-width: 100%;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-}
-
-.table-responsive table {
-    width: 100%;
-    min-width: 420px;
-    border-collapse: collapse;
-}
-
-.table-responsive th,
-.table-responsive td {
-    padding: 10px;
-    white-space: nowrap;
-}
-
-.table-responsive th {
-    background-color: #f2f4f8;
-    font-weight: bold;
-}
-
-.table-responsive tr:hover {
-    background-color: #f5f8fc;
-}
-
-/* =========================================
-   9. Sidebar card improvements
-   ========================================= */
-
-#pay-attention,
-#user-card,
-#top-rated,
-#top-contributors,
-#find-user {
-    background-color: #fff;
-    border: 1px solid #d5d5d5;
-    border-radius: 8px;
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
-}
-
-#pay-attention:hover,
-#user-card:hover,
-#top-rated:hover,
-#top-contributors:hover,
-#find-user:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 5px 14px rgba(0, 0, 0, 0.10);
-}
-
-/* Keep cards comfortable on smaller screens */
-@media (max-width: 700px) {
-    .table-responsive {
-        width: 100%;
-    }
-
-    .table-responsive table {
-        min-width: 420px;
-    }
-
-    #pay-attention,
-    #user-card,
-    #top-rated,
-    #top-contributors,
-    #find-user {
-        margin-top: 15px;
+    th, td {
+        padding: 5px;
+        font-size: 12px;
     }
 }

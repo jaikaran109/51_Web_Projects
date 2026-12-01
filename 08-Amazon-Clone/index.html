@@ -6,31 +6,29 @@
     <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Amazon Clone | Online Shopping</title>
-    <meta name="description" content="Explore Amazon Clone | Online Shopping. Discover shopping categories and save your favourites with the wishlist feature.">
-
+    <title>Amazon Clone</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Main Navbar -->
-    <header>
+    <!-- NAVBAR -->
+    <div id="navbar">
 
-        <nav class="navbar">
+        <div id="logo">
+            <img src="image/amazon_logo.png" alt="Amazon Logo">
+        </div>
 
             <div class="nav-logo nav-border">
                 <img src="image/amazon_logo.png" alt="Amazon" decoding="async" loading="lazy">
             </div>
 
-            <div class="nav-location nav-border">
-                <span class="location-top">Deliver to</span>
-                <div class="location-bottom">
-                    <span>📍</span>
-                    <strong>India</strong>
-                </div>
-            </div>
+        <!-- HAMBURGER BUTTON -->
+        <button id="hamburger" aria-label="Toggle navigation menu">
+            ☰
+        </button>
+
+        <div id="search">
 
             <form class="search-bar">
                 <select aria-label="Search category">
@@ -61,10 +59,7 @@
                 <strong>Account & Lists <small>▾</small></strong>
             </div>
 
-            <div class="nav-orders nav-border">
-                <span>Returns</span>
-                <strong>& Orders</strong>
-            </div>
+            <button aria-label="Search">🔍</button>
 
             <div class="nav-cart nav-border">
                 <span class="cart-icon">🛒</span>
@@ -100,6 +95,8 @@
 
     </header>
 
+    <!-- NAVIGATION PANEL -->
+    <div id="panel">
 
     <!-- Main Content -->
     <main>
@@ -107,236 +104,76 @@
         <!-- Hero Section -->
         <section class="hero">
 
-            <img
-                src="image/hero_image.jpg"
-                alt="Explore amazing shopping deals"
-                decoding="async"
-                fetchpriority="high"
-            >
+    <!-- HERO SECTION -->
+    <div id="hero">
+        <img src="image/hero_image.jpg" alt="Amazon Shopping Offers">
+    </div>
 
-            <div class="hero-message">
-                <p>
-                    You are on amazon.com. You can also shop on
-                    <a href="#">Amazon India</a> for millions of products.
-                </p>
-            </div>
+    <!-- MESSAGE -->
+    <div id="msg">
+        You are on amazon.com. You can also shop on Amazon India.
+    </div>
 
-        </section>
+    <!-- SHOPPING SECTION -->
+    <div id="shopping">
 
+        <div class="box">
+            <h2>Clothes</h2>
+            <img src="image/box1_image.jpg" alt="Clothes">
+            <a href="">see more</a>
+        </div>
 
-        <!-- Shopping Categories -->
-        <section class="shopping-section" id="shopping-section">
+        <div class="box">
+            <h2>Health & Personal Care</h2>
+            <img src="image/box2_image.jpg" alt="Health and Personal Care">
+            <a href="">see more</a>
+        </div>
 
-            <div class="shopping-grid">
+        <div class="box">
+            <h2>Furniture</h2>
+            <img src="image/box3_image.jpg" alt="Furniture">
+            <a href="">see more</a>
+        </div>
 
-                <!-- Clothes -->
-                <article class="product-card">
+        <div class="box">
+            <h2>Electronics</h2>
+            <img src="image/box4_image.jpg" alt="Electronics">
+            <a href="">see more</a>
+        </div>
 
-                    <h2>Clothes</h2>
+        <div class="box">
+            <h2>Beauty Picks</h2>
+            <img src="image/box5_image.jpg" alt="Beauty Products">
+            <a href="">see more</a>
+        </div>
 
-                    <button
-                        type="button"
-                        class="wishlist-btn"
-                        data-category="Clothes"
-                        aria-label="Add Clothes to wishlist"
-                        aria-pressed="false">
-                        ♡ Add to Wishlist
-                    </button>
+        <div class="box">
+            <h2>Pet Care</h2>
+            <img src="image/box6_image.jpg" alt="Pet Care">
+            <a href="">see more</a>
+        </div>
 
-                    <img src="image/box1_image.jpg" alt="Clothing collection" loading="lazy">
+        <div class="box">
+            <h2>New Arrival in Toys</h2>
+            <img src="image/box7_image.jpg" alt="Toys">
+            <a href="">see more</a>
+        </div>
 
-                    <a href="#">See more</a>
-
-                </article>
-
-
-                <!-- Health & Personal Care -->
-                <article class="product-card">
-
-                    <h2>Health &amp; Personal Care</h2>
-
-                    <button
-                        type="button"
-                        class="wishlist-btn"
-                        data-category="Health & Personal Care"
-                        aria-label="Add Health and Personal Care to wishlist"
-                        aria-pressed="false">
-                        ♡ Add to Wishlist
-                    </button>
-
-                    <img src="image/box2_image.jpg" alt="Health and personal care products" loading="lazy">
-
-                    <a href="#">See more</a>
-
-                </article>
-
-
-                <!-- Furniture -->
-                <article class="product-card">
-
-                    <h2>Furniture</h2>
-
-                    <button
-                        type="button"
-                        class="wishlist-btn"
-                        data-category="Furniture"
-                        aria-label="Add Furniture to wishlist"
-                        aria-pressed="false">
-                        ♡ Add to Wishlist
-                    </button>
-
-                    <img src="image/box3_image.jpg" alt="Furniture collection" loading="lazy">
-
-                    <a href="#">See more</a>
-
-                </article>
-
-
-                <!-- Electronics -->
-                <article class="product-card">
-
-                    <h2>Electronics</h2>
-
-                    <button
-                        type="button"
-                        class="wishlist-btn"
-                        data-category="Electronics"
-                        aria-label="Add Electronics to wishlist"
-                        aria-pressed="false">
-                        ♡ Add to Wishlist
-                    </button>
-
-                    <img src="image/box4_image.jpg" alt="Electronic products" loading="lazy">
-
-                    <a href="#">See more</a>
-
-                </article>
-
+        <div class="box">
+            <h2>Discover Fashion Trends</h2>
+            <img src="image/box8_image.jpg" alt="Fashion Trends">
+            <a href="">see more</a>
+        </div>
 
                 <!-- Beauty Picks -->
                 <article class="product-card">
 
-                    <h2>Beauty Picks</h2>
+    <!-- BACK TO TOP -->
+    <div id="back" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+        Back to Top
+    </div>
 
-                    <button
-                        type="button"
-                        class="wishlist-btn"
-                        data-category="Beauty Picks"
-                        aria-label="Add Beauty Picks to wishlist"
-                        aria-pressed="false">
-                        ♡ Add to Wishlist
-                    </button>
-
-                    <img src="image/box5_image.jpg" alt="Beauty products" loading="lazy">
-
-                    <a href="#">See more</a>
-
-                </article>
-
-
-                <!-- Pet Care -->
-                <article class="product-card">
-
-                    <h2>Pet Care</h2>
-
-                    <button
-                        type="button"
-                        class="wishlist-btn"
-                        data-category="Pet Care"
-                        aria-label="Add Pet Care to wishlist"
-                        aria-pressed="false">
-                        ♡ Add to Wishlist
-                    </button>
-
-                    <img src="image/box6_image.jpg" alt="Pet care products" loading="lazy">
-
-                    <a href="#">See more</a>
-
-                </article>
-
-
-                <!-- New Arrivals in Toys -->
-                <article class="product-card">
-
-                    <h2>New Arrivals in Toys</h2>
-
-                    <button
-                        type="button"
-                        class="wishlist-btn"
-                        data-category="New Arrivals in Toys"
-                        aria-label="Add New Arrivals in Toys to wishlist"
-                        aria-pressed="false">
-                        ♡ Add to Wishlist
-                    </button>
-
-                    <img src="image/box7_image.jpg" alt="New toys" loading="lazy">
-
-                    <a href="#">See more</a>
-
-                </article>
-
-
-                <!-- Discover Fashion Trends -->
-                <article class="product-card">
-
-                    <h2>Discover Fashion Trends</h2>
-
-                    <button
-                        type="button"
-                        class="wishlist-btn"
-                        data-category="Discover Fashion Trends"
-                        aria-label="Add Discover Fashion Trends to wishlist"
-                        aria-pressed="false">
-                        ♡ Add to Wishlist
-                    </button>
-
-                    <img src="image/box8_image.jpg" alt="Fashion trends" loading="lazy">
-
-                    <a href="#">See more</a>
-
-                </article>
-
-            </div>
-
-        </section>
-
-
-        <!-- NEW: Wishlist Section -->
-        <section class="wishlist-section" id="wishlist-section" hidden>
-
-            <div class="wishlist-header">
-                <h2>My Wishlist <span id="wishlist-heading-count">(0)</span></h2>
-
-                <button
-                    type="button"
-                    id="back-to-shopping"
-                    class="back-shopping-btn">
-                    ← Continue Shopping
-                </button>
-            </div>
-
-            <div id="wishlist-items" class="wishlist-grid">
-
-                <!-- Saved wishlist items will be added here using JavaScript -->
-
-            </div>
-
-            <p id="wishlist-empty" class="wishlist-empty">
-                Your wishlist is empty. Start saving your favourite categories!
-            </p>
-
-        </section>
-
-    </main>
-
-
-    <!-- Back To Top -->
-    <a href="#" class="back-to-top">
-        Back to top ↑
-    </a>
-
-
-    <!-- Footer -->
+    <!-- FOOTER -->
     <footer>
 
         <div class="footer-content">
@@ -389,9 +226,9 @@
 
     </footer>
 
-
-    <!-- JavaScript -->
+    <!-- JAVASCRIPT -->
     <script src="script.js"></script>
 
 </body>
+
 </html>
