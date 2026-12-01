@@ -12,9 +12,12 @@ body {
 }
 
 .container {
-    background-color: #e5e5fd;
     min-height: 100vh;
-    border: 10px solid #1d1e4c;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 80% 5%, rgba(38, 70, 117, 0.17), transparent 35%),
+        radial-gradient(ellipse at 5% 55%, rgba(217, 181, 109, 0.05), transparent 30%),
+        var(--bg);
 }
 
 .content {
