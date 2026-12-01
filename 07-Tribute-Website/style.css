@@ -1,7 +1,14 @@
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+    color: #333;
 }
 
 .container {
@@ -13,64 +20,204 @@
 .content {
     max-width: 900px;
     margin: 0 auto;
+    padding: 20px;
 }
+
+/* Hero Section */
 .top_section {
-    margin-top: 100px;
+    margin-top: 50px;
+    min-height: 350px;
+    position: relative;
     display: flex;
-    justify-content: space-between;
-    align-items: flex-end;
-}
-.top_section h1 {
-    font-size: 50px;
-    font-weight: bold;
-    color: #1d1e4c;
-    text-transform: uppercase;
-}
-.top_section h4 {
-    font-size: 30px;
-    text-align: end;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    border-radius: 15px;
+    background: #1d1e4c;
 }
 
 .image_container {
-    border-radius: 50%;
-    overflow: hidden;
+    position: absolute;
+    inset: 0;
 }
 
-.image_container,
-img {
-    width: 300px;
-    height: 320px;
+.image_container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 25%;
 }
+
+.hero_overlay {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    min-height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    background: rgba(0, 0, 0, 0.55);
+    padding: 20px;
+}
+
+.hero_overlay h1 {
+    font-size: 42px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.hero_overlay h4 {
+    font-size: 25px;
+    margin-top: 10px;
+}
+
+.hero_overlay p {
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+/* About Section */
 .about_section {
     margin-top: 50px;
 }
+
 .about_section h2 {
-    font-size: 70px;
+    font-size: 50px;
     font-weight: 400;
     margin-bottom: 20px;
+    color: #1d1e4c;
 }
+
 .about_section p {
-    font-size: 20px;
+    font-size: 18px;
     line-height: 30px;
-    letter-spacing: 1.2px;
+    letter-spacing: 1px;
     text-align: justify;
 }
+
+/* Timeline Section */
+.timeline_section {
+    margin-top: 50px;
+}
+
+.timeline_section h2,
+.quotes_section h2,
+.biography_section h2,
+.legacy_section h2 {
+    font-size: 35px;
+    color: #1d1e4c;
+    margin-bottom: 25px;
+}
+
+.timeline_item {
+    border-left: 4px solid #1d1e4c;
+    padding: 10px 20px;
+    margin: 20px 0;
+}
+
+.timeline_item h3 {
+    color: #e67e22;
+    font-size: 24px;
+}
+
+/* Quotes Section */
+.quotes_section {
+    margin-top: 50px;
+}
+
+.quotes_section blockquote {
+    background: white;
+    border-left: 5px solid #e67e22;
+    padding: 20px;
+    margin-bottom: 20px;
+    font-size: 18px;
+    font-style: italic;
+    border-radius: 5px;
+}
+
+/* Biography Section */
 .biography_section {
     margin: 50px 0;
 }
-.biography_section h3 {
-    margin-bottom: 20px;
-}
+
 .biography_section ul {
-    margin-left: 50px;
+    margin-left: 30px;
 }
+
 .biography_section li {
     margin-bottom: 15px;
 }
 
-footer {
+/* Legacy Section */
+.legacy_section {
     margin: 50px 0;
 }
-footer p {
-    text-align: end;    
+
+.legacy_section p {
+    font-size: 18px;
+    line-height: 30px;
+}
+
+/* Footer */
+footer {
+    background: #1d1e4c;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        border-width: 5px;
+    }
+
+    .content {
+        padding: 15px;
+    }
+
+    .top_section {
+        margin-top: 20px;
+        min-height: 300px;
+    }
+
+    .hero_overlay {
+        min-height: 300px;
+    }
+
+    .hero_overlay h1 {
+        font-size: 30px;
+    }
+
+    .about_section h2 {
+        font-size: 38px;
+    }
+
+    .timeline_section h2,
+    .quotes_section h2,
+    .biography_section h2,
+    .legacy_section h2 {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero_overlay h1 {
+        font-size: 24px;
+    }
+
+    .hero_overlay h4 {
+        font-size: 20px;
+    }
+
+    .about_section p {
+        font-size: 16px;
+    }
+
+    .quotes_section blockquote {
+        font-size: 16px;
+    }
 }
