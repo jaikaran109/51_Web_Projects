@@ -306,6 +306,23 @@ This repository is suitable for:
 
 ---
 
+---
+
+## 📋 Repository Description Checklist
+
+When updating the GitHub repository description, ensure that it:
+
+- [ ] Clearly explains the purpose of the repository.
+- [ ] Mentions 51 beginner-friendly web development projects.
+- [ ] Highlights HTML, CSS, and JavaScript technologies.
+- [ ] Mentions frontend development and learning opportunities.
+- [ ] Highlights open-source contribution opportunities.
+- [ ] Includes Hacktoberfest and GSSoC.
+- [ ] Uses clear and concise wording.
+
+---
+
+
 ## 📜 Code of Conduct
 
 Please follow the guidelines mentioned in [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
