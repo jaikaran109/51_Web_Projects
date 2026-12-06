@@ -17,7 +17,7 @@ A fun and interactive **Rock Paper Scissors** game built using **HTML, CSS, and 
 ## ✨ Features
 
 * 🖱️ Click-based gameplay
-* ⌨️ **Keyboard shortcuts** — play with `R`, `P` and `S`
+* ⌨️ **Keyboard shortcuts** — play with `R`, `P` and `S` 
 * 🌗 **Light / Dark mode** — one-click toggle that follows your system theme and remembers your choice
 * 🤖 Random computer moves
 * 📊 Real-time score tracking
