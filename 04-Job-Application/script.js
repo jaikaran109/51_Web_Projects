@@ -6,6 +6,7 @@
     var summaryTitle = document.getElementById('error-summary-title');
     var summaryList = document.getElementById('error-summary-list');
     var status = document.getElementById('form-status');
+    var statusMessage = status.querySelector('.toast-content p');
 
     // Native validation is switched off here (not in the HTML) so that, if this
     // script fails to load, the browser's built-in `required` checks still work.
@@ -16,6 +17,7 @@
     var PIN_RE = /^[1-9][0-9]{5}$/;
     var CV_EXTENSIONS = ['pdf', 'doc', 'docx'];
     var CV_MAX_BYTES = 5 * 1024 * 1024;
+    var PHONE_RE = /^\+?[0-9\s().-]+$/;
 
     // A past start date makes no sense for a new application.
     function todayISO() {
@@ -45,6 +47,15 @@
             var v = el.value.trim();
             if (!v) return 'Enter your email address.';
             if (!EMAIL_RE.test(v)) return 'Enter a valid email address, like name@example.com.';
+            return '';
+        },
+        phone: function (el) {
+            var v = el.value.trim();
+            if (!v) return 'Enter your phone number.';
+            var digits = v.replace(/\D/g, '');
+            if (!PHONE_RE.test(v) || digits.length < 7 || digits.length > 15) {
+            return 'Enter a valid phone number with 7 to 15 digits.';
+         }
             return '';
         },
         job_role: function (el) {
@@ -159,7 +170,6 @@
 
     form.addEventListener('submit', function (e) {
         e.preventDefault();
-        status.textContent = '';
 
         fieldIds.forEach(function (id) {
             touched[id] = true;
@@ -177,7 +187,7 @@
         var firstName = document.getElementById('first_name').value.trim();
         form.reset();
         touched = {};
-        status.textContent = 'Thank you, ' + firstName + '! Your application has been submitted.';
+        statusMessage.textContent = 'Thank you, ' + firstName + '! Your application has been submitted.';
         showToast();
     });
 })();

@@ -78,6 +78,22 @@
                     </div>
 
                     <div class="form-control">
+                        <label for="phone">Phone Number *</label>
+                        <input
+                            id="phone"
+                            name="phone"
+                            type="tel"
+                            placeholder="Enter Phone Number"
+                            autocomplete="tel"
+                            inputmode="tel"
+                            maxlength="20"
+                            required
+                            aria-describedby="phone-error"
+                        >
+                        <p class="error-message" id="phone-error" role="alert" hidden></p>
+                    </div>
+
+                    <div class="form-control">
                         <label for="job_role">
                             Job Role <span class="required-mark" aria-hidden="true">*</span>
                         </label>
