@@ -17,7 +17,7 @@
   var PIN_RE = /^[1-9][0-9]{5}$/;
   var CV_EXTENSIONS = ["pdf", "doc", "docx"];
   var CV_MAX_BYTES = 5 * 1024 * 1024;
-  var PHONE_RE = /^\+?[0-9\s().-]+$/;
+  var PHONE_RE = /^\+?(?:\d+|\(\d+\))(?:[ .-]?(?:\d+|\(\d+\)))*$/;
 
   // A past start date makes no sense for a new application.
   function todayISO() {
