@@ -17,7 +17,7 @@
   var PIN_RE = /^[1-9][0-9]{5}$/;
   var CV_EXTENSIONS = ["pdf", "doc", "docx"];
   var CV_MAX_BYTES = 5 * 1024 * 1024;
-  var PHONE_RE = /^\+?(?:\d+|\(\d+\))(?:[ .-]?(?:\d+|\(\d+\)))*$/;
+  var PHONE_RE = /^\+?(?:\(\d+\)|\d+)(?:(?:\s*[-.]\s*|\s+)(?:\(\d+\)|\d+))*$/;
 
   // A past start date makes no sense for a new application.
   function todayISO() {
@@ -56,7 +56,7 @@
       var v = el.value.trim();
       if (!v) return "Enter your phone number.";
       var digits = v.replace(/\D/g, "");
-      if (!PHONE_RE.test(v) || digits.length < 7 || digits.length > 15) {
+      if (digits.length < 7 || digits.length > 15 || !PHONE_RE.test(v)) {
         return "Enter a valid phone number with 7 to 15 digits.";
       }
       return "";
