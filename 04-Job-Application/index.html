@@ -1,211 +1,244 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Job Application Form</title>
-    <meta name="description" content="Explore Job Application Form in the 51 Web Projects collection. Discover this hands-on web development project and its features.">
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+    <meta
+      name="description"
+      content="Explore Job Application Form in the 51 Web Projects collection. Discover this hands-on web development project and its features."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
     <main class="container">
-        <div class="apply-box">
-            <h1>Job Application
-                <span class="title-small">
-                    (web)
-                </span>
-            </h1>
+      <div class="apply-box">
+        <h1>
+          Job Application
+          <span class="title-small"> (web) </span>
+        </h1>
 
-            <p class="required-note">Fields marked with <span class="required-mark" aria-hidden="true">*</span><span class="sr-only">an asterisk</span> are required.</p>
+        <p class="required-note">
+          Fields marked with
+          <span class="required-mark" aria-hidden="true">*</span
+          ><span class="sr-only">an asterisk</span> are required.
+        </p>
 
-            <!-- Filled in by script.js when the form has problems -->
-            <div id="error-summary" class="error-summary" tabindex="-1" hidden>
-                <h2 id="error-summary-title"></h2>
-                <ul id="error-summary-list"></ul>
-            </div>
-
-            <form id="application-form" action="" novalidate>
-                <div class="form-container">
-                    <div class="form-control">
-                        <label for="first_name">
-                            First Name <span class="required-mark" aria-hidden="true">*</span>
-                        </label>
-                        <input
-                            id="first_name"
-                            name="first_name"
-                            type="text"
-                            placeholder="Enter First Name"
-                            autocomplete="given-name"
-                            maxlength="50"
-                            required
-                            aria-describedby="first_name-error"
-                        >
-                        <p class="error-message" id="first_name-error" hidden></p>
-                    </div>
-
-                    <div class="form-control">
-                        <label for="last_name">
-                            Last Name <span class="required-mark" aria-hidden="true">*</span>
-                        </label>
-                        <input
-                            id="last_name"
-                            name="last_name"
-                            type="text"
-                            placeholder="Enter Last Name"
-                            autocomplete="family-name"
-                            maxlength="50"
-                            required
-                            aria-describedby="last_name-error"
-                        >
-                        <p class="error-message" id="last_name-error" hidden></p>
-                    </div>
-
-                    <div class="form-control">
-                        <label for="email">
-                            Email <span class="required-mark" aria-hidden="true">*</span>
-                        </label>
-                        <input
-                            id="email"
-                            name="email"
-                            type="email"
-                            placeholder="Enter Email"
-                            autocomplete="email"
-                            required
-                            aria-describedby="email-error"
-                        >
-                        <p class="error-message" id="email-error" hidden></p>
-                    </div>
-
-                    <div class="form-control">
-                        <label for="job_role">
-                            Job Role <span class="required-mark" aria-hidden="true">*</span>
-                        </label>
-                        <select
-                            id="job_role"
-                            name="job_role"
-                            required
-                            aria-describedby="job_role-error"
-                        >
-                            <option value="">Select Job Role</option>
-                            <option value="frontend">Frontend Developer</option>
-                            <option value="backend">Backend Developer</option>
-                            <option value="full_stack">Full Stack Developer</option>
-                            <option value="ui_ux">UI UX Developer</option>
-                        </select>
-                        <p class="error-message" id="job_role-error" hidden></p>
-                    </div>
-
-                    <div class="textarea_control">
-                        <label for="address">
-                            Address <span class="required-mark" aria-hidden="true">*</span>
-                        </label>
-                        <textarea
-                            id="address"
-                            name="address"
-                            rows="4"
-                            cols="50"
-                            placeholder="Enter Address"
-                            autocomplete="street-address"
-                            maxlength="200"
-                            required
-                            aria-describedby="address-error"
-                        ></textarea>
-                        <p class="error-message" id="address-error" hidden></p>
-                    </div>
-
-                    <div class="form-control">
-                        <label for="city">
-                            City <span class="required-mark" aria-hidden="true">*</span>
-                        </label>
-                        <input
-                            id="city"
-                            name="city"
-                            type="text"
-                            placeholder="Enter City"
-                            autocomplete="address-level2"
-                            maxlength="50"
-                            required
-                            aria-describedby="city-error"
-                        >
-                        <p class="error-message" id="city-error" hidden></p>
-                    </div>
-
-                    <div class="form-control">
-                        <label for="pin_code">
-                            Pin Code <span class="required-mark" aria-hidden="true">*</span>
-                        </label>
-                        <!-- type="text" + inputmode keeps the numeric keypad on mobile
-                             without the spinner and without dropping leading digits -->
-                        <input
-                            id="pin_code"
-                            name="pin_code"
-                            type="text"
-                            inputmode="numeric"
-                            placeholder="Enter Pin Code"
-                            autocomplete="postal-code"
-                            maxlength="6"
-                            pattern="[1-9][0-9]{5}"
-                            required
-                            aria-describedby="pin_code-hint pin_code-error"
-                        >
-                        <p class="hint" id="pin_code-hint">6 digits, e.g. 110001</p>
-                        <p class="error-message" id="pin_code-error" hidden></p>
-                    </div>
-
-                    <div class="form-control">
-                        <label for="date">
-                            Start Date <span class="required-mark" aria-hidden="true">*</span>
-                        </label>
-                        <input
-                            id="date"
-                            name="date"
-                            type="date"
-                            required
-                            aria-describedby="date-error"
-                        >
-                        <p class="error-message" id="date-error" hidden></p>
-                    </div>
-
-                    <div class="form-control">
-                        <label for="cv">
-                            Upload Your CV <span class="required-mark" aria-hidden="true">*</span>
-                        </label>
-                        <input
-                            id="cv"
-                            name="cv"
-                            type="file"
-                            accept=".pdf,.doc,.docx"
-                            required
-                            aria-describedby="cv-hint cv-error"
-                        >
-                        <p class="hint" id="cv-hint">PDF, DOC or DOCX, up to 5 MB</p>
-                        <p class="error-message" id="cv-error" hidden></p>
-                    </div>
-                </div>
-
-                <div class="button-container">
-                    <button type="submit">Apply Now</button>
-                </div>
-            </form>
+        <!-- Filled in by script.js when the form has problems -->
+        <div id="error-summary" class="error-summary" tabindex="-1" hidden>
+          <h2 id="error-summary-title"></h2>
+          <ul id="error-summary-list"></ul>
         </div>
 
-<div id="form-status" class="toast-notification" role="status" aria-live="polite">
-    <div class="toast-icon">✓</div>
+        <form id="application-form" action="" method="POST" novalidate>
+          <div class="form-container">
+            <div class="form-control">
+              <label for="first_name">
+                First Name
+                <span class="required-mark" aria-hidden="true">*</span>
+              </label>
+              <input
+                id="first_name"
+                name="first_name"
+                type="text"
+                placeholder="Enter First Name"
+                autocomplete="given-name"
+                maxlength="50"
+                required
+                aria-describedby="first_name-error"
+              />
+              <p class="error-message" id="first_name-error" hidden></p>
+            </div>
 
-    <div class="toast-content">
-        <h3>Application Submitted!</h3>
-        <p>Your application has been received successfully.</p>
-    </div>
+            <div class="form-control">
+              <label for="last_name">
+                Last Name
+                <span class="required-mark" aria-hidden="true">*</span>
+              </label>
+              <input
+                id="last_name"
+                name="last_name"
+                type="text"
+                placeholder="Enter Last Name"
+                autocomplete="family-name"
+                maxlength="50"
+                required
+                aria-describedby="last_name-error"
+              />
+              <p class="error-message" id="last_name-error" hidden></p>
+            </div>
 
-    <button type="button" class="toast-close" aria-label="Close notification">
-        &times;
-    </button>
+            <div class="form-control">
+              <label for="email">
+                Email <span class="required-mark" aria-hidden="true">*</span>
+              </label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                placeholder="Enter Email"
+                autocomplete="email"
+                required
+                aria-describedby="email-error"
+              />
+              <p class="error-message" id="email-error" hidden></p>
+            </div>
 
-    <div class="toast-progress"></div>
-</div>
+            <div class="form-control">
+              <label for="phone">Phone Number *</label>
+              <input
+                id="phone"
+                name="phone"
+                type="tel"
+                placeholder="Enter Phone Number"
+                autocomplete="tel"
+                inputmode="tel"
+                required
+                aria-describedby="phone-error"
+              />
+              <p class="error-message" id="phone-error" role="alert" hidden></p>
+            </div>
 
+            <div class="form-control">
+              <label for="job_role">
+                Job Role <span class="required-mark" aria-hidden="true">*</span>
+              </label>
+              <select
+                id="job_role"
+                name="job_role"
+                required
+                aria-describedby="job_role-error"
+              >
+                <option value="">Select Job Role</option>
+                <option value="frontend">Frontend Developer</option>
+                <option value="backend">Backend Developer</option>
+                <option value="full_stack">Full Stack Developer</option>
+                <option value="ui_ux">UI UX Developer</option>
+              </select>
+              <p class="error-message" id="job_role-error" hidden></p>
+            </div>
+
+            <div class="textarea_control">
+              <label for="address">
+                Address <span class="required-mark" aria-hidden="true">*</span>
+              </label>
+              <textarea
+                id="address"
+                name="address"
+                rows="4"
+                cols="50"
+                placeholder="Enter Address"
+                autocomplete="street-address"
+                maxlength="200"
+                required
+                aria-describedby="address-error"
+              ></textarea>
+              <p class="error-message" id="address-error" hidden></p>
+            </div>
+
+            <div class="form-control">
+              <label for="city">
+                City <span class="required-mark" aria-hidden="true">*</span>
+              </label>
+              <input
+                id="city"
+                name="city"
+                type="text"
+                placeholder="Enter City"
+                autocomplete="address-level2"
+                maxlength="50"
+                required
+                aria-describedby="city-error"
+              />
+              <p class="error-message" id="city-error" hidden></p>
+            </div>
+
+            <div class="form-control">
+              <label for="pin_code">
+                Pin Code <span class="required-mark" aria-hidden="true">*</span>
+              </label>
+              <!-- type="text" + inputmode keeps the numeric keypad on mobile
+                             without the spinner and without dropping leading digits -->
+              <input
+                id="pin_code"
+                name="pin_code"
+                type="text"
+                inputmode="numeric"
+                placeholder="Enter Pin Code"
+                autocomplete="postal-code"
+                maxlength="6"
+                pattern="[1-9][0-9]{5}"
+                required
+                aria-describedby="pin_code-hint pin_code-error"
+              />
+              <p class="hint" id="pin_code-hint">6 digits, e.g. 110001</p>
+              <p class="error-message" id="pin_code-error" hidden></p>
+            </div>
+
+            <div class="form-control">
+              <label for="date">
+                Start Date
+                <span class="required-mark" aria-hidden="true">*</span>
+              </label>
+              <input
+                id="date"
+                name="date"
+                type="date"
+                required
+                aria-describedby="date-error"
+              />
+              <p class="error-message" id="date-error" hidden></p>
+            </div>
+
+            <div class="form-control">
+              <label for="cv">
+                Upload Your CV
+                <span class="required-mark" aria-hidden="true">*</span>
+              </label>
+              <input
+                id="cv"
+                name="cv"
+                type="file"
+                accept=".pdf,.doc,.docx"
+                required
+                aria-describedby="cv-hint cv-error"
+              />
+              <p class="hint" id="cv-hint">PDF, DOC or DOCX, up to 5 MB</p>
+              <p class="error-message" id="cv-error" hidden></p>
+            </div>
+          </div>
+
+          <div class="button-container">
+            <button type="submit">Apply Now</button>
+          </div>
+        </form>
+      </div>
+
+      <div
+        id="form-status"
+        class="toast-notification"
+        role="status"
+        aria-live="polite"
+      >
+        <div class="toast-icon">✓</div>
+
+        <div class="toast-content">
+          <h3>Application Submitted!</h3>
+          <p>Your application has been received successfully.</p>
+        </div>
+
+        <button
+          type="button"
+          class="toast-close"
+          aria-label="Close notification"
+        >
+          &times;
+        </button>
+
+        <div class="toast-progress"></div>
+      </div>
     </main>
     <script src="script.js"></script>
-</body>
+  </body>
 </html>
