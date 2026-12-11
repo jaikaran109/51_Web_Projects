@@ -1689,3 +1689,27 @@ input:checked + .toggle-slider:before {
   opacity: 0.4;
   cursor: not-allowed;
 }
+
+.alarm-audio-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.alarm-audio-status {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.alarm-audio-controls .btn {
+  min-height: 40px;
+}
+
+.popup-card .alarm-audio-status {
+  margin: 12px 0;
+}

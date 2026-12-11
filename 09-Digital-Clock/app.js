@@ -9,8 +9,10 @@ let historyLogs = JSON.parse(localStorage.getItem("clock_historyLogs")) || [];
 
 let ringingAlarm = null;
 let lastCheckedMinute = "";
-let ringInterval = null;
-let audioCtx = null;
+const alarmAudio = window.AlarmAudio.create({
+  AudioContext: window.AudioContext || window.webkitAudioContext,
+  onStateChange: handleAlarmAudioStateChange,
+});
 let triggeredAlarms = new Set();
 let weatherCache = {};
 let currentTimeTheme = "";
@@ -251,6 +253,7 @@ function stopActiveAlarm() {
   stopRinger();
   alarmPopup.classList.add("hidden");
   ringingAlarm = null;
+  updateAlarmAudioUi();
 }
 
 function snoozeActiveAlarm() {
@@ -264,30 +267,97 @@ function snoozeActiveAlarm() {
 }
 
 // ================= AUDIO =================
-function initAudio() {
-  if (!audioCtx) {
-    audioCtx = new AudioContext();
+function updateAlarmAudioUi(message) {
+  const enabled = alarmAudio.isEnabled();
+  const userEnabled = alarmAudio.isUserEnabled();
+  const defaultMessage = !userEnabled
+    ? "Alarm sound is disabled. Enable it to hear scheduled alarms."
+    : enabled
+      ? "Alarm sound is enabled. Scheduled alarms can play."
+      : "Alarm sound is temporarily paused. It will resume when browser audio is available.";
+
+  document.querySelectorAll("[data-alarm-audio-toggle]").forEach((button) => {
+    button.textContent = userEnabled ? "Disable alarm sound" : "Enable alarm sound";
+    button.setAttribute("aria-pressed", String(userEnabled));
+  });
+
+  document.querySelectorAll("[data-alarm-audio-status]").forEach((status) => {
+    status.textContent = message || defaultMessage;
+  });
+}
+
+function handleAlarmAudioStateChange({ state, reason, error }) {
+  if (reason === "playback-error") {
+    updateAlarmAudioUi(
+      `Alarm playback failed: ${error || "Unknown audio error"}. Enable alarm sound to try again.`,
+    );
+    return;
+  }
+
+  if (reason === "enable-error") {
+    updateAlarmAudioUi(error || "Alarm sound could not be enabled.");
+    return;
+  }
+
+  if (reason === "disabled") {
+    updateAlarmAudioUi();
+    return;
+  }
+
+  if (state === "interrupted" || state === "suspended") {
+    if (!alarmAudio.isUserEnabled()) {
+      updateAlarmAudioUi();
+      return;
+    }
+
+    updateAlarmAudioUi(
+      ringingAlarm
+        ? "Alarm is still active. Sound is temporarily paused and will resume when browser audio is available."
+        : "Alarm sound is temporarily paused. Enable it again when browser audio is available.",
+    );
+    return;
+  }
+
+  if (state === "closed") {
+    updateAlarmAudioUi(
+      "Browser audio was closed. Enable alarm sound again to hear alarms.",
+    );
+    return;
+  }
+
+  updateAlarmAudioUi();
+}
+
+async function toggleAlarmSound() {
+  if (alarmAudio.isUserEnabled()) {
+    try {
+      await alarmAudio.disable();
+      updateAlarmAudioUi();
+    } catch (error) {
+      updateAlarmAudioUi(error.message);
+    }
+    return;
+  }
+
+  try {
+    await alarmAudio.enable();
+    updateAlarmAudioUi();
+    if (ringingAlarm) startRinger();
+  } catch (error) {
+    updateAlarmAudioUi(error.message);
   }
 }
 
 function startRinger() {
-  initAudio();
-
-  ringInterval = setInterval(() => {
-    const osc = audioCtx.createOscillator();
-    const gain = audioCtx.createGain();
-    osc.type = "sine";
-    osc.frequency.value = 800;
-    gain.gain.value = 0.1;
-    osc.connect(gain);
-    gain.connect(audioCtx.destination);
-    osc.start();
-    osc.stop(audioCtx.currentTime + 0.2);
-  }, 500);
+  if (!alarmAudio.start()) {
+    updateAlarmAudioUi(
+      "Alarm is ringing without sound. Enable alarm sound to hear the alert.",
+    );
+  }
 }
 
 function stopRinger() {
-  clearInterval(ringInterval);
+  alarmAudio.stop();
 }
 
 // ================= WORLD CLOCKS =================

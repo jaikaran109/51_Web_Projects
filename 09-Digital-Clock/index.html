@@ -208,6 +208,21 @@
     </h2>
   </header>
 
+  <div class="alarm-audio-controls">
+    <p class="alarm-audio-status" data-alarm-audio-status role="status" aria-live="polite">
+      Alarm sound is disabled. Enable it to hear scheduled alarms.
+    </p>
+    <button
+      type="button"
+      class="btn btn-outline"
+      data-alarm-audio-toggle
+      onclick="toggleAlarmSound()"
+      aria-pressed="false"
+    >
+      Enable alarm sound
+    </button>
+  </div>
+
   <form
     class="alarm-form"
     onsubmit="
@@ -455,7 +470,19 @@
               <h2 id="popup-alarm-title">Alarm!</h2>
               <p id="popup-alarm-time">00:00</p>
               <p id="popup-alarm-label">Your alarm is ready.</p>
+              <p class="alarm-audio-status" data-alarm-audio-status role="status" aria-live="polite">
+                Alarm sound is disabled. Enable it to hear scheduled alarms.
+              </p>
               <div class="popup-actions">
+                <button
+                  type="button"
+                  class="btn btn-outline"
+                  data-alarm-audio-toggle
+                  onclick="toggleAlarmSound()"
+                  aria-pressed="false"
+                >
+                  Enable alarm sound
+                </button>
                 <button onclick="snoozeActiveAlarm()" class="btn btn-ghost">
                   Snooze
                 </button>
@@ -473,6 +500,7 @@
             aria-hidden="true"
           ></audio>
 
+          <script src="alarm-audio.js"></script>
           <script src="app.js"></script>
         </div>
       </div>
