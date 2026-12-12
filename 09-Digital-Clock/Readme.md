@@ -36,7 +36,7 @@ Each theme updates the accent color across all UI elements — buttons, toggle s
 - **Delete** individual alarms or clear all
 - **Snooze** feature — dismiss an alarm and it re-triggers after the chosen interval
 - **Alarm ringing overlay** — full-screen popup with snooze/stop buttons
-- **Audio tones** via Web Audio API oscillator + MP3 fallback
+- **Audio tones** via the Web Audio API after explicit user interaction
 - **History logs** — records every triggered alarm with timestamps
 
 ### 🎯 Accessibility
@@ -100,10 +100,11 @@ Click **"+ Add"** in the World Clocks card. A modal opens with a searchable list
 4. Toggle alarms on/off with the switch
 5. Delete with the &times; button
 6. Click **"Clear All"** to remove all alarms
+7. Before relying on an audible alarm, click **Enable alarm sound** in the Alarm Manager after loading the page. Browsers require this user interaction before scheduled audio can play. The ringing popup also lets you enable sound after an alarm has started.
 
 When an alarm triggers:
 - A full-screen popup appears
-- An audio tone plays
+- If alarm sound is enabled, an audio tone plays. A tone interrupted temporarily by the browser resumes when audio becomes available again.
 - Click **Snooze** to dismiss temporarily, or **Stop Alarm** to turn it off
 - The event is logged in the alarm history
 
