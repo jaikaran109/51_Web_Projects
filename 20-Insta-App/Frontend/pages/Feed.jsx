@@ -5,7 +5,7 @@ const Feed = () => {
 
   useEffect(()=> {
     const getData = async ()=> {
-        let response = await fetch('http://localhost:5050/posts') ; 
+        let response = await fetch(`${import.meta.env.VITE_API_URL}/posts`) ; 
         let data = await response.json() ; 
         setPost(data) ;
     }

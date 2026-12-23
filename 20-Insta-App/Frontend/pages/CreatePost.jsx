@@ -9,7 +9,7 @@ const CreatePost = () => {
   const submitHandler = async (e) => {
     e.preventDefault();
     console.log(formData);
-    const response = await fetch("http://localhost:5050/create-post", {
+    const response = await fetch(`${import.meta.env.VITE_API_URL}/create-post`, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
