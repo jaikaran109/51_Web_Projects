@@ -18,8 +18,17 @@ let data = [
 ]
 
 async function seedDB() {
-    await Product.insertMany(data) ; 
-    console.log(`Data Added...`) ;
+    await Product.bulkWrite(
+        data.map((product) => ({
+            updateOne: {
+                filter: { name: product.name },
+                update: { $set: product },
+                upsert: true
+            }
+        }))
+    );
+
+    console.log('Seed data added or updated successfully...');
 }
 
 module.exports = seedDB ;

@@ -7,18 +7,18 @@
     "start": "nodemon server.js",
     "seed": "node seed.js"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/ayush-68789/Summer-E-Commerce-Project-.git"
-  },
+ "repository": {
+  "type": "git",
+  "url": "https://github.com/jaikaran109/51_Web_Projects.git"
+},
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/ayush-68789/Summer-E-Commerce-Project-/issues"
-  },
-  "homepage": "https://github.com/ayush-68789/Summer-E-Commerce-Project-#readme",
+  "url": "https://github.com/jaikaran109/51_Web_Projects/issues"
+},
+ "homepage": "https://github.com/jaikaran109/51_Web_Projects/tree/main/10-E-Commerce_Shopping_App",
   "dependencies": {
     "bcrypt": "^6.0.0",
     "cookie-parser": "^1.4.7",
