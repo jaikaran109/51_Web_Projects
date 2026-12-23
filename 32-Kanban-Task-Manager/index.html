@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kanban Task Manager | 51 Web Projects</title>
+<meta name="description" content="Drag-and-drop Kanban board with To Do, In Progress, and Done columns. Tasks persist in localStorage.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <h1>📋 Kanban Task Manager</h1>
+    <p>Organize tasks across To Do, In Progress, and Done.</p>
+  </div>
+</header>
+
+<main class="container">
+  <div class="board-header">
+    <h2>Board</h2>
+    <button id="add-task-btn" type="button" class="btn-primary">+ Add Task</button>
+  </div>
+
+  <!-- Add / edit task form -->
+  <section class="card form-card hidden" id="form-card">
+    <h2 id="form-title">Add Task</h2>
+    <form id="task-form" novalidate>
+      <input type="hidden" id="task-id">
+      <div class="form-grid">
+        <div class="field full">
+          <label for="task-title">Title <span class="req" aria-hidden="true">*</span></label>
+          <input type="text" id="task-title" placeholder="e.g. Design homepage" required>
+          <span class="error" id="title-error" aria-live="polite"></span>
+        </div>
+        <div class="field">
+          <label for="task-status">Status <span class="req" aria-hidden="true">*</span></label>
+          <select id="task-status" required>
+            <option value="todo">To Do</option>
+            <option value="inprogress">In Progress</option>
+            <option value="done">Done</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="task-priority">Priority</label>
+          <select id="task-priority">
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="task-due">Due date (optional)</label>
+          <input type="date" id="task-due">
+        </div>
+      </div>
+      <div class="field full">
+        <label for="task-desc">Description</label>
+        <textarea id="task-desc" rows="3" placeholder="Add details about this task..."></textarea>
+      </div>
+      <div class="form-actions">
+        <button type="submit" id="form-submit" class="btn-primary">Save Task</button>
+        <button type="button" id="form-cancel" class="btn-secondary hidden">Cancel</button>
+        <button type="button" id="form-delete" class="btn-delete hidden">Delete Task</button>
+      </div>
+    </form>
+  </section>
+
+  <!-- Kanban board -->
+  <div id="kanban-board" class="kanban-board" role="grid" aria-label="Task board">
+    <!-- columns injected by JS -->
+  </div>
+
+  <div id="empty-board" class="empty-state hidden" role="status" aria-live="polite">
+    <p>No tasks yet. Add your first task above!</p>
+  </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

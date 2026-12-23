@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Expense Tracker | 51 Web Projects</title>
+<meta name="description" content="Track income and expenses with categories, totals, filtering, and localStorage persistence.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <h1>💰 Expense Tracker</h1>
+    <p>Track your income and expenses with ease.</p>
+  </div>
+</header>
+
+<main class="container">
+  <div class="summary-grid">
+    <div class="card balance" id="balance-card">
+      <span class="label">Balance</span>
+      <span class="value" id="balance">$0.00</span>
+    </div>
+    <div class="card income">
+      <span class="label">Total Income</span>
+      <span class="value" id="income-total">$0.00</span>
+    </div>
+    <div class="card expense">
+      <span class="label">Total Expenses</span>
+      <span class="value" id="expense-total">$0.00</span>
+    </div>
+  </div>
+
+  <section class="card-section">
+    <h2>Category Breakdown</h2>
+    <div id="breakdown" class="breakdown">
+      <p class="empty">No transactions yet.</p>
+    </div>
+  </section>
+
+  <section class="card-section">
+    <h2>Transactions</h2>
+    <div class="controls">
+      <select id="filter-type" aria-label="Filter by transaction type">
+        <option value="all">All Types</option>
+        <option value="income">Income</option>
+        <option value="expense">Expense</option>
+      </select>
+      <input type="search" id="search-desc" placeholder="Search description..." aria-label="Search transactions by description">
+      <button id="clear-filters" type="button">Clear Filters</button>
+    </div>
+    <table role="grid" aria-label="Transaction list">
+      <thead>
+        <tr>
+          <th scope="col">Date</th>
+          <th scope="col">Description</th>
+          <th scope="col">Category</th>
+          <th scope="col">Type</th>
+          <th scope="col">Amount</th>
+          <th scope="col" class="actions-col">Actions</th>
+        </tr>
+      </thead>
+      <tbody id="transactions-body"></tbody>
+    </table>
+    <div id="transactions-empty" class="empty hidden">No transactions found.</div>
+  </section>
+
+  <section class="card-section">
+    <h2 id="form-title">Add Transaction</h2>
+    <form id="txn-form" novalidate>
+      <input type="hidden" id="txn-id">
+      <div class="form-grid">
+        <div class="field">
+          <label for="txn-type">Type <span class="req" aria-hidden="true">*</span></label>
+          <select id="txn-type" required>
+            <option value="expense">Expense</option>
+            <option value="income">Income</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="txn-amount">Amount <span class="req" aria-hidden="true">*</span></label>
+          <input type="number" id="txn-amount" step="0.01" min="0" placeholder="0.00" required>
+          <span class="error" id="amount-error" aria-live="polite"></span>
+        </div>
+        <div class="field">
+          <label for="txn-desc">Description <span class="req" aria-hidden="true">*</span></label>
+          <input type="text" id="txn-desc" placeholder="e.g. Groceries" required>
+          <span class="error" id="desc-error" aria-live="polite"></span>
+        </div>
+        <div class="field">
+          <label for="txn-category">Category <span class="req" aria-hidden="true">*</span></label>
+          <select id="txn-category" required>
+            <option value="">Select category</option>
+            <option value="Food">Food</option>
+            <option value="Transport">Transport</option>
+            <option value="Housing">Housing</option>
+            <option value="Entertainment">Entertainment</option>
+            <option value="Utilities">Utilities</option>
+            <option value="Healthcare">Healthcare</option>
+            <option value="Salary">Salary</option>
+            <option value="Freelance">Freelance</option>
+            <option value="Investment">Investment</option>
+            <option value="Other">Other</option>
+          </select>
+          <span class="error" id="category-error" aria-live="polite"></span>
+        </div>
+        <div class="field">
+          <label for="txn-date">Date <span class="req" aria-hidden="true">*</span></label>
+          <input type="date" id="txn-date" required>
+          <span class="error" id="date-error" aria-live="polite"></span>
+        </div>
+      </div>
+      <div class="form-actions">
+        <button type="submit" id="form-submit" class="btn-primary">Add Transaction</button>
+        <button type="button" id="form-cancel" class="btn-secondary hidden">Cancel Edit</button>
+      </div>
+    </form>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

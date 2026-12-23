@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>URL Shortener | 51 Web Projects</title>
+<meta name="description" content="Shorten URLs, track clicks, and manage your links locally.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <h1>🔗 URL Shortener</h1>
+    <p>Create short links and track clicks locally.</p>
+  </div>
+</header>
+
+<main class="container">
+  <section class="card">
+    <h2>Shorten a URL</h2>
+    <form id="shorten-form">
+      <div class="form-group">
+        <label for="url-input">URL</label>
+        <input type="url" id="url-input" name="url" placeholder="https://example.com" required autocomplete="off">
+        <span class="error" id="url-error" aria-live="polite"></span>
+      </div>
+      <button type="submit" class="btn-primary">Shorten</button>
+    </form>
+  </section>
+
+  <section id="links-section" class="card hidden">
+    <h2>Your Links</h2>
+    <p>Total links: <span id="total-links">0</span></p>
+    <div id="links-list" class="links-list"></div>
+    <button id="clear-btn" class="btn-secondary">Clear all links</button>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

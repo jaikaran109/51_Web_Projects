@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Recipe Finder | 51 Web Projects</title>
+<meta name="description" content="Search and filter recipes from a bundled sample dataset. Save your favorites locally. No API required.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <h1>🍳 Recipe Finder</h1>
+    <p>Search, filter, and save recipes from a built-in collection.</p>
+  </div>
+</header>
+
+<main class="container">
+  <section class="card controls-card">
+    <div class="search-wrap" role="search" aria-label="Recipe search">
+      <label for="recipe-search" class="visually-hidden">Search recipes by name or ingredient</label>
+      <input type="search" id="recipe-search" placeholder="Search by name or ingredient (e.g. chicken, pasta)..." aria-label="Search recipes" autocomplete="off">
+      <span class="search-icon" aria-hidden="true">🔍</span>
+    </div>
+    <div class="filters">
+      <label for="filter-category">Category</label>
+      <select id="filter-category" aria-label="Filter by category">
+        <option value="all">All Categories</option>
+      </select>
+      <label for="filter-dietary">Dietary</label>
+      <select id="filter-dietary" aria-label="Filter by dietary label">
+        <option value="all">All Diets</option>
+      </select>
+    </div>
+    <p id="results-count" class="count"></p>
+  </section>
+
+  <div id="error-box" class="state-box error hidden" role="alert" aria-live="polite"></div>
+
+  <section class="card results-card">
+    <div id="recipe-grid" class="recipe-grid" role="grid" aria-label="Recipes"></div>
+    <div id="recipe-empty" class="empty-state hidden" role="status" aria-live="polite">
+      <p>No recipes match your filters.</p>
+    </div>
+  </section>
+
+  <!-- Recipe detail (shown inline below results on mobile/desktop) -->
+  <section id="detail-section" class="card detail-card hidden" aria-labelledby="detail-title">
+    <button id="detail-back" type="button" class="btn-back">← Back to results</button>
+    <div class="detail-header">
+      <h2 id="detail-title" class="detail-title"></h2>
+      <div class="detail-meta" id="detail-meta"></div>
+      <button id="detail-fav" type="button" class="btn-fav" aria-label="Add to favorites">★ Save favorite</button>
+    </div>
+    <div class="detail-body">
+      <div class="detail-columns">
+        <div class="detail-ingredients">
+          <h3>Ingredients</h3>
+          <ul id="detail-ingredients-list" class="ingredient-list"></ul>
+        </div>
+        <div class="detail-instructions">
+          <h3>Instructions</h3>
+          <ol id="detail-instructions-list" class="instruction-list"></ol>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="recipes.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

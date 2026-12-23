@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weather Dashboard | 51 Web Projects</title>
+<meta name="description" content="Search any city and view current weather plus a multi-day forecast, powered by the free Open-Meteo API (no API key required).">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <h1>🌤️ Weather Dashboard</h1>
+    <p>Current weather and forecast for any city.</p>
+  </div>
+</header>
+
+<main class="container">
+  <section class="card search-card">
+    <div class="search-box" role="search" aria-label="City search">
+      <label for="city-input" class="visually-hidden">Search for a city</label>
+      <input type="search" id="city-input" placeholder="Enter city name (e.g. London)" aria-label="City name" autocomplete="off">
+      <button id="search-btn" type="button">Search</button>
+    </div>
+    <p id="search-hint" class="hint">Try: London, Tokyo, New York, Sydney</p>
+  </section>
+
+  <!-- Error / network state -->
+  <div id="error-box" class="state-box error hidden" role="alert" aria-live="polite"></div>
+
+  <!-- Loading state -->
+  <div id="loading-box" class="state-box loading hidden" aria-live="polite">
+    <span class="spinner" aria-hidden="true"></span> Fetching weather data…
+  </div>
+
+  <!-- Empty state -->
+  <div id="empty-box" class="state-box empty hidden" aria-live="polite">
+    <p>No weather data yet. Search for a city to get started.</p>
+  </div>
+
+  <!-- Current weather -->
+  <section id="current-section" class="card current-card hidden">
+    <div class="current-header">
+      <div id="current-location" class="location"></div>
+      <time id="current-time" class="time"></time>
+    </div>
+    <div class="current-main">
+      <div class="temp-big" id="current-temp">--°</div>
+      <div class="weather-line">
+        <span id="current-icon" class="weather-icon" aria-hidden="true">🌤️</span>
+        <span id="current-desc" class="desc">--</span>
+      </div>
+    </div>
+    <div class="current-details">
+      <div class="detail"><span class="label">Humidity</span><span class="value" id="current-humidity">--%</span></div>
+      <div class="detail"><span class="label">Wind</span><span class="value" id="current-wind">-- km/h</span></div>
+      <div class="detail"><span class="label">Feels like</span><span class="value" id="current-feels">--°</span></div>
+    </div>
+  </section>
+
+  <!-- Forecast -->
+  <section id="forecast-section" class="card forecast-card hidden">
+    <h2 class="section-title">Multi-Day Forecast</h2>
+    <div id="forecast-list" class="forecast-grid"></div>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

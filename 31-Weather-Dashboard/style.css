@@ -1,0 +1,68 @@
+/* Weather Dashboard styles */
+* { box-sizing: border-box; }
+html { line-height: 1.5; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  background: #eef2f7;
+  color: #1f2937;
+}
+.container { max-width: 700px; margin: 0 auto; padding: 18px; }
+
+.site-header { background: #2563eb; color: #fff; padding: 26px 0; text-align: center; }
+.site-header .container { display: flex; flex-direction: column; gap: 6px; align-items: center; }
+.site-header h1 { margin: 0; font-size: 1.6rem; }
+.site-header p { margin: 0; opacity: 0.9; font-size: 0.95rem; }
+
+.card { background: #fff; border-radius: 12px; padding: 20px; margin-bottom: 18px; box-shadow: 0 4px 6px rgba(0,0,0,0.06); }
+
+.search-box { display: flex; gap: 8px; max-width: 520px; }
+.search-box input[type="search"] {
+  flex: 1; padding: 12px 14px; border: 1px solid #d1d5db; border-radius: 8px; font-size: 1rem; font-family: inherit;
+}
+.search-box input[type="search"]:focus { outline: none; border-color: #2563eb; box-shadow: 0 0 0 3px rgba(37,99,235,0.15); }
+.search-box button { padding: 12px 20px; border: none; border-radius: 8px; background: #2563eb; color: #fff; font-size: 1rem; font-weight: 600; cursor: pointer; }
+.search-box button:hover { background: #1d4ed8; }
+.search-box button:active { transform: scale(0.98); }
+.hint { margin: 6px 0 0 0; font-size: 0.85rem; color: #6b7280; text-align: center; }
+
+.state-box { padding: 18px; border-radius: 10px; margin-bottom: 16px; text-align: center; }
+.state-box.hidden { display: none; }
+.state-box.error { background: #fee2e2; color: #991b1b; border: 1px solid #fecaca; }
+.state-box.loading { background: #dbeafe; color: #1e40af; border: 1px solid #bfdbfe; }
+.state-box.empty { background: #f3f4f6; color: #4b5563; border: 1px solid #e5e7eb; }
+.spinner { display: inline-block; width: 16px; height: 16px; border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%; animation: spin 0.8s linear infinite; margin-right: 8px; vertical-align: middle; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.current-header { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
+.location { font-size: 1.5rem; font-weight: 700; }
+.time { font-size: 0.95rem; color: #6b7280; }
+
+.current-main { display: flex; align-items: center; gap: 16px; margin-bottom: 16px; flex-wrap: wrap; }
+.temp-big { font-size: 3.2rem; font-weight: 800; line-height: 1; color: #111827; }
+.weather-line { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.weather-icon { font-size: 2.6rem; line-height: 1; }
+.desc { font-size: 1.25rem; color: #374151; }
+
+.current-details { display: flex; gap: 12px; flex-wrap: wrap; border-top: 1px solid #e5e7eb; padding-top: 14px; }
+.detail { flex: 1 1 140px; display: flex; justify-content: space-between; font-size: 0.95rem; }
+.detail .label { color: #6b7280; }
+.detail .value { font-weight: 700; color: #111827; }
+
+.section-title { margin: 0 0 12px 0; font-size: 1.15rem; color: #111827; display: flex; align-items: center; gap: 8px; }
+.forecast-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 12px; }
+.forecast-card-day { background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 10px; padding: 14px 10px; text-align: center; }
+.forecast-card-day .day { font-weight: 700; font-size: 0.95rem; margin-bottom: 6px; color: #111827; }
+.forecast-card-day .date { font-size: 0.8rem; color: #6b7280; margin-bottom: 8px; display: block; }
+.forecast-card-day .icon { font-size: 2rem; line-height: 1; margin-bottom: 6px; display: block; }
+.forecast-card-day .temps { font-size: 1rem; font-weight: 700; color: #111827; }
+.forecast-card-day .desc { font-size: 0.85rem; color: #374151; }
+
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); border: 0; }
+
+@media (max-width: 520px) {
+  .search-box { flex-direction: column; }
+  .search-box input[type="search"], .search-box button { width: 100%; }
+  .temp-big { font-size: 2.4rem; }
+  .current-header { flex-direction: column; align-items: flex-start; gap: 4px; }
+}
