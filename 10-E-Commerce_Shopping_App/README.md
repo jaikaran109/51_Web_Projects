@@ -1,116 +1,179 @@
-# Summer-E-Commerce-Project
+# E-Commerce Shopping App
 
-![GitHub stars](https://img.shields.io/github/stars/ayush-68789/Summer-E-Commerce-Project?style=for-the-badge&logo=github) ![GitHub forks](https://img.shields.io/github/forks/ayush-68789/Summer-E-Commerce-Project?style=for-the-badge&logo=github) ![GitHub issues](https://img.shields.io/github/issues/ayush-68789/Summer-E-Commerce-Project?style=for-the-badge&logo=github) ![Last commit](https://img.shields.io/github/last-commit/ayush-68789/Summer-E-Commerce-Project?style=for-the-badge&logo=github) ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) ![License](https://img.shields.io/badge/license-ISC-green?style=for-the-badge)
+A full-stack e-commerce web application built using Node.js, Express.js, MongoDB, Mongoose, and EJS.
 
-## 📑 Table of Contents
+## Tech Stack
 
-- [Description](#description)
-- [Tech Stack](#tech-stack)
-- [Quick Start](#quick-start)
-- [Key Dependencies](#key-dependencies)
-- [Available Scripts](#available-scripts)
-- [Project Structure](#project-structure)
-- [Development Setup](#development-setup)
-- [Contributing](#contributing)
-- [License](#license)
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB
+- **ODM:** Mongoose
+- **Frontend:** EJS, HTML, CSS, JavaScript
+- **Authentication:** JSON Web Token (JWT), bcrypt
 
-## 📝 Description
+## Features
 
-E-Commerce Project Industrial level
+- Product listing and management
+- Product details and reviews
+- User authentication
+- MongoDB database integration
+- Server-side rendering using EJS
 
-## 🛠️ Tech Stack
+## Prerequisites
 
-- 🚀 **Express.js**
-- 🟨 **JavaScript**
-- 🍃 **MongoDB**
+Before running the application, install:
 
-**Notable libraries:** Mongoose
+- [Node.js](https://nodejs.org/) (v20.19.0 or later recommended)
+- npm
+- MongoDB Community Server or a MongoDB Atlas account
+- Git
 
-## ⚡ Quick Start
+## Getting Started
+
+### 1. Clone the repository
 
 ```bash
+git clone https://github.com/Ganesh-Machale/51_Web_Projects.git
+```
 
-# 1. Clone the repository
-git clone https://github.com/ayush-68789/Summer-E-Commerce-Project.git
+### 2. Navigate to the project directory
 
-# 2. Install dependencies
+```bash
+cd 51_Web_Projects/10-E-Commerce_Shopping_App
+```
+
+### 3. Install dependencies
+
+```bash
 npm install
-
-# 3. Configure the environment
-copy .env.example .env
-
-# 4. Start the dev server
-npm run start
 ```
 
-Update `.env` with the connection details for your MongoDB instance before starting the application.
+### 4. Configure environment variables
 
-## 📦 Key Dependencies
+Create your `.env` file using the example:
 
-```
-ejs: ^6.0.1
-ejs-mate: ^4.0.0
-express: ^5.2.1
-method-override: ^3.0.0
-mongoose: ^9.6.3
-nodemon: ^3.1.14
+**Windows PowerShell:**
+
+```powershell
+Copy-Item .env.example .env
 ```
 
-## 🚀 Available Scripts
+Open `.env` and configure your MongoDB connection:
 
-| Script | Command | Description |
-| --- | --- | --- |
-| Start | `npm run start` | Start the development server with Nodemon |
-| Seed | `npm run seed` | Populate MongoDB with the default products |
-
-## 📁 Project Structure
-
+```env
+PORT=5050
+MONGO_URI=mongodb://127.0.0.1:27017/ecommerce
 ```
-.
-├── config
+
+For MongoDB Atlas, replace the local MongoDB URI with your Atlas connection string.
+
+**Important:** Never commit your actual `.env` file or database credentials.
+
+### 5. Seed the database
+
+Make sure MongoDB is running and your `.env` is configured.
+
+Execute:
+
+```bash
+npm run seed
+```
+
+This command inserts or updates the default sample products in MongoDB.
+
+You can run the seed command again without creating duplicate copies of the sample products.
+
+### 6. Start the application
+
+```bash
+npm start
+```
+
+The application will connect to MongoDB and start the Express server.
+
+Open your browser:
+
+```text
+http://localhost:5050
+```
+
+## Available Scripts
+
+| Command | Description |
+|---|---|
+| `npm install` | Install project dependencies |
+| `npm run seed` | Insert or update sample products |
+| `npm start` | Start the development server using Nodemon |
+
+## Environment Variables
+
+| Variable | Description | Example |
+|---|---|---|
+| `PORT` | Port used by the Express server | `5050` |
+| `MONGO_URI` | MongoDB connection string | `mongodb://127.0.0.1:27017/ecommerce` |
+
+## Project Structure
+
+```text
+10-E-Commerce_Shopping_App/
+│
+├── config/
 │   └── db.js
-├── models
-│   └── Product.js
+│
+├── controllers/
+├── middleware/
+├── models/
+├── public/
+├── routes/
+├── views/
+│
+├── .env.example
+├── .gitignore
 ├── package.json
-├── routes
-│   └── product.js
 ├── seed.js
 ├── server.js
-└── views
-    ├── layouts
-    │   └── boilerPlate.ejs
-    ├── partials
-    │   └── navbar.ejs
-    └── products
-        ├── edit.ejs
-        ├── index.ejs
-        ├── new.ejs
-        └── show.ejs
+└── README.md
 ```
 
-## 🛠️ Development Setup
+## Screenshots
 
-### Node.js / JavaScript
-1. Install Node.js (v18+ recommended)
-2. Install dependencies: `npm install` (or `yarn` / `pnpm install` / `bun install`)
-3. Start the dev server: see the **Quick Start** above
+Add genuine screenshots of the running application in a `screenshots/` folder.
 
-## 👥 Contributing
+Example:
 
-Contributions are welcome! Here's the standard flow:
+```text
+screenshots/
+├── homepage.png
+├── product-details.png
+└── login.png
+```
 
-1. **Fork** the repository
-2. **Clone** your fork: `git clone https://github.com/ayush-68789/Summer-E-Commerce-Project.git`
-3. **Branch**: `git checkout -b feature/your-feature`
-4. **Commit**: `git commit -m 'feat: add some feature'`
-5. **Push**: `git push origin feature/your-feature`
-6. **Open** a pull request
+Display them here:
 
-Please follow the existing code style and include tests for new behavior where applicable.
+![Homepage](screenshots/homepage.png)
 
-## 📜 License
+![Product Details](screenshots/product-details.png)
 
-This project is licensed under the **ISC** License.
+![Login Page](screenshots/login.png)
 
----
-*This README was generated with ❤️ by [ReadmeBuddy](https://readmebuddy.com)*
+## Troubleshooting
+
+- **MongoDB connection error:** Ensure MongoDB is running and `MONGO_URI` is correct.
+- **Missing environment variables:** Make sure you have created `.env` from `.env.example`.
+- **Dependencies missing:** Run `npm install`.
+- **Port already in use:** Change the `PORT` value in your `.env` file.
+- **No sample products:** Run `npm run seed`.
+
+## Contributing
+
+Contributions are welcome!
+
+1. Fork the repository.
+2. Create a new branch.
+3. Make your changes.
+4. Commit your changes.
+5. Push your branch.
+6. Open a Pull Request.
+
+## License
+
+This project is licensed under the ISC License.
