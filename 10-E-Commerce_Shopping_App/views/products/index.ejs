@@ -1,20 +1,50 @@
+
 <% layout('layouts/boilerplate.ejs') %>
 <%- include ('../partials/navbar') %>
-    <div class="row">
+
+<div class="container mt-4">
+    <div class="row g-4">
+
         <% for(let x of data){ %>
-            <div class="col-2">
-                <div class="card" style="width: 18rem;">
-                    <img src="<%=x.img%>" class="card-img-top" alt="...">
-                    <div class="card-body">
-                        <h5 class="card-title"><%=x.name%></h5>
-                        <p class="card-text"><%=x.desc%></p>
-                        <p class="card-text">₹<%=x.price%></p>
-                        <a href="/products/<%= x._id%>" class="btn btn-primary">View Product</a>
-                        <form action="/products/<%=x._id%>?_method=DELETE" method="POST">
-                            <button class="submit btn btn-danger">Delete</button>
-                        </form>
+
+            <div class="col-12 col-sm-6 col-md-4">
+                <div class="card h-100">
+
+                    <img src="<%= x.img %>"
+                         class="card-img-top"
+                         alt="<%= x.name %>"
+                         style="height: 250px; object-fit: contain;">
+
+                    <div class="card-body d-flex flex-column">
+
+                        <h5 class="card-title"><%= x.name %></h5>
+
+                        <p class="card-text"><%= x.desc %></p>
+
+                        <p class="card-text">
+                            &#8377;<%= x.price %>
+                        </p>
+
+                        <div class="mt-auto">
+                            <a href="/products/<%= x._id %>"
+                               class="btn btn-primary">
+                                View Product
+                            </a>
+
+                            <form action="/products/<%= x._id %>?_method=DELETE"
+                                  method="POST"
+                                  class="mt-2">
+                                <button class="btn btn-danger">
+                                    Delete
+                                </button>
+                            </form>
+                        </div>
+
                     </div>
                 </div>
             </div>
+
         <% } %>
+
     </div>
+</div>
