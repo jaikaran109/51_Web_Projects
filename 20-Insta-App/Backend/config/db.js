@@ -1,13 +1,13 @@
-const mongoose = require('mongoose') ; 
+const mongoose = require('mongoose');
 
 const connectDB = async () => {
-    await mongoose.connect("mongodb://127.0.0.1:27017/Insta-App")
-    .then(()=>{
-        console.log('DB CONNECTED...') ; 
-    })
-    .catch((err) => {
-        console.log('Error', err) ;
-    })
-}
+    try {
+        await mongoose.connect(process.env.MONGO_URI);
+        console.log('DB CONNECTED...');
+    } catch (err) {
+        console.log('Database connection error:', err);
+        throw err;
+    }
+};
 
-module.exports = connectDB ;
+module.exports = connectDB;
