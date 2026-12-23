@@ -1,0 +1,95 @@
+.app {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 24px;
+  color: #333;
+}
+
+h1 {
+  margin: 0 0 8px 0;
+  font-size: 1.8rem;
+}
+
+.workspaces {
+  background: #f8f9fa;
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+}
+
+.workspaces div {
+  margin-bottom: 12px;
+  padding: 8px;
+  background: #fff;
+  border-radius: 4;
+}
+
+.workspaces strong {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.workspaces button {
+  float: right;
+  padding: 4px 8px;
+  fontSize: 0.75rem;
+}
+
+.project-section {
+  marginBottom: 24px;
+}
+
+.project-section h3 {
+  margin: 0 0 12px 0;
+  fontSize: 1rem;
+}
+
+.project-section input {
+  width: 60%;
+  padding: 6px;
+  marginRight: 8px;
+}
+
+.project-section button {
+  padding: 4px 8px;
+  fontSize: 0.75rem;
+}
+
+.task-item {
+  marginBottom: 8px;
+  padding: 4px;
+  background: #f1f1f1;
+  borderRadius: 3px;
+}
+
+.task-item strong {
+  display: block;
+}
+
+.project-section .task-item {
+  background: transparent;
+}
+
+.activity-log div {
+  fontSize: 0.85rem;
+  color: #555;
+  marginBottom: 4px;
+}
+
+.error {
+  color: #dc3545;
+  margin: 8px 0;
+  textAlign: center;
+}
+
+.success {
+  color: #28a745;
+  margin: 8px 0;
+  textAlign: center;
+}

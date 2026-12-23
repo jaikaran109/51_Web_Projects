@@ -1,0 +1,107 @@
+.app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #333;
+}
+
+header h1 {
+  margin: 0 0 1rem 0;
+  fontSize: 1.5rem;
+}
+
+section {
+  marginBottom: 2rem;
+}
+
+input {
+  padding: 6px 10px;
+  fontSize: 0.9rem;
+  marginRight: 8px;
+}
+
+button {
+  padding: 6px 12px;
+  fontSize: 0.9rem;
+  marginLeft: 4px;
+}
+
+ul {
+  listStyle: none;
+  padding: 0;
+}
+
+li {
+  marginBottom: 0.5rem;
+}
+
+.course-card {
+  border: 1px solid #ddd;
+  borderRadius: 4px;
+  padding: 1rem;
+  marginBottom: 0.5rem;
+  background: #fff;
+  cursor: pointer;
+}
+
+.course-card:hover {
+  background: #f8f9fa;
+}
+
+.enroll-btn {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  borderRadius: 3px;
+  fontSize: 0.75rem;
+}
+
+.enrolled-btn {
+  background: #6c757d;
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  borderRadius: 3px;
+  fontSize: 0.75rem;
+}
+
+.lesson-item {
+  marginBottom: 0.25rem;
+}
+
+.lesson-item input {
+  marginRight: 0.25rem;
+}
+
+.quiz-question {
+  marginBottom: 0.5rem;
+}
+
+.quiz-question strong {
+  display: block;
+  marginBottom: 0.25rem;
+}
+
+.radio-group label {
+  display: block;
+  marginBottom: 0.25rem;
+}
+
+.add-input {
+  width: 60%;
+}
+
+.instructor-section {
+  marginTop: 2rem;
+}
+
+.instructor-section input {
+  width: 70%;
+}

@@ -1,0 +1,113 @@
+.app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 24px;
+  color: #333;
+}
+
+h1 {
+  margin: 0 0 8px 0;
+  font-size: 1.8rem;
+}
+
+.events-list {
+  background: #f8f9fa;
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+}
+
+.event-item {
+  padding: 12px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+
+.event-item:hover {
+  background: #e2e6ea;
+}
+
+.event-item h3 {
+  margin: 0 0 4px 0;
+  font-size: 1rem;
+}
+
+.event-item p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.event-details {
+  background: #fff;
+  padding: 24px;
+  border-radius: 8px;
+  margin-top: 24px;
+}
+
+.event-details h2 {
+  margin: 0 0 12px 0;
+  font-size: 1.5rem;
+}
+
+.event-details p {
+  margin: 0 0 20px 0;
+  font-size: 0.95rem;
+}
+
+.seat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(40px, 1fr));
+  gap: 6px;
+  margin-top: 16px;
+}
+
+.seat {
+  width: 40px;
+  height: 30px;
+  background: #e9ecef;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  cursor: pointer;
+  user-select: none;
+  transition: background 0.2s;
+}
+
+.seat.available:hover:not(.booked) {
+  background: #28a745;
+  color: white;
+}
+
+.seat.booked {
+  background: #dc3545;
+  color: white;
+  cursor: not-allowed;
+}
+
+.seat.available {
+  background: #fff;
+  color: #333;
+}
+
+.error {
+  color: #dc3545;
+  margin: 8px 0;
+  text-align: center;
+}
+
+.success {
+  color: #28a745;
+  margin: 8px 0;
+  text-align: center;
+}

@@ -1,0 +1,137 @@
+.app {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 24px;
+  color: #333;
+}
+
+h1 {
+  margin: 0 0 8px 0;
+  font-size: 1.8rem;
+}
+
+p {
+  margin: 0;
+  opacity: 0.8;
+  font-size: 0.95rem;
+}
+
+.room-controls {
+  background: #f8f9fa;
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.room-controls input {
+  padding: 8px 12px;
+  font-size: 1rem;
+  margin-right: 8px;
+}
+
+.room-controls button {
+  padding: 8px 16px;
+  font-size: 1rem;
+}
+
+.chat-view {
+  background: #f8f9fa;
+  height: 400px;
+  border-radius: 8px;
+  overflow: hidden;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.messages {
+  padding: 16px;
+  height: 350px;
+  overflow-y: auto;
+  background: #fff;
+}
+
+.message {
+  margin-bottom: 12px;
+  padding: 8px 12px;
+  border-radius: 12px;
+  max-width: 80%;
+}
+
+.message.own {
+  background: #dcfffd;
+  margin-left: auto;
+  text-align: right;
+}
+
+.message.other {
+  background: #e2e6ea;
+}
+
+.message .username {
+  font-size: 0.75rem;
+  color: #666;
+  margin-bottom: 4px;
+  display: block;
+}
+
+.message .text {
+  font-size: 0.95rem;
+}
+
+.message .time {
+  font-size: 0.75rem;
+  color: #888;
+  margin-top: 4px;
+  display: block;
+}
+
+.typing {
+  padding: 4px 8px;
+  margin-bottom: 8px;
+  font-size: 0.85rem;
+  color: #666;
+  font-style: italic;
+}
+
+.input-area {
+  padding: 12px;
+  background: #fff;
+  border-top: 1px solid #ddd;
+  display: flex;
+  gap: 8px;
+}
+
+.input-area textarea {
+  flex: 1;
+  padding: 8px 12px;
+  font-size: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  resize: vertical;
+}
+
+.input-area button {
+  padding: 0 16px;
+  background: #333;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.input-area button:focus-visible {
+  outline: 2px solid #333;
+}
+
+.room-info {
+  padding: 8px 12px;
+  font-size: 0.9rem;
+  color: #666;
+  border-top: 1px solid #ddd;
+}

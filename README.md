@@ -175,6 +175,11 @@ Choose any project folder and open the `index.html` file in your browser.
 | 24 | Student Management System | HTML, CSS, JS, Node.js, MongoDB | Full Stack | ✅ Complete |
 | 25 | UI Project Using Tailwind | HTML, CSS, JS, React | React + Vite + Tailwind | ✅ Complete |
 | 26 | AI-Powered Smart Food Donation & Distribution System | HTML, CSS, JS, React, Node.js, MongoDB | Full Stack | ✅ Complete |
+| 35 | Real-Time Collaborative Whiteboard | React, TypeScript, Node.js | React + Vite + Socket.io | — | 🆕 In Progress |
+| 36 | Real-Time Chat Platform | React, TypeScript, Node.js | React + Vite + Socket.io | — | 🆕 In Progress |
+| 37 | Event Ticket Booking System | React, TypeScript, Node.js, SQLite | React + Vite + Node + SQLite | — | 🆕 In Progress |
+| 38 | Project Management SaaS | React, TypeScript, Node.js, SQLite | React + Vite + Node + SQLite | — | 🆕 In Progress |
+| 39 | Online Learning Platform | React, TypeScript | React + Vite + LocalStorage | — | 🆕 In Progress |
 
 ---
 
