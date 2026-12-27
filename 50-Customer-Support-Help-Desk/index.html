@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A lightweight support desk for organizing customer requests and keeping tickets moving.">
+  <title>Kindred | Support desk</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <aside class="sidebar"><a class="brand" href="./"><span class="brand-icon">k</span> kindred</a><p class="workspace">WORKSPACE <span>⌄</span></p><a class="nav active" href="#tickets">▣ &nbsp; Inbox <span id="open-badge">0</span></a><a class="nav" href="#tickets" data-status-link="Open">◷ &nbsp; Open tickets</a><a class="nav" href="#tickets" data-status-link="Resolved">✓ &nbsp; Resolved</a><div class="side-bottom"><div class="team-avatar">K</div><div><strong>Kindred team</strong><small>Support workspace</small></div><button type="button" aria-label="Workspace menu">···</button></div></aside>
+  <main class="main" id="tickets">
+    <header class="topbar"><div><p class="eyebrow">CUSTOMER CARE</p><h1>Support inbox</h1></div><button id="new-ticket" class="primary" type="button">＋ New ticket</button></header>
+    <section class="metrics"><article><span>All tickets</span><strong id="total">0</strong></article><article><span>Needs a reply</span><strong id="open">0</strong></article><article><span>High priority</span><strong id="high">0</strong></article><article><span>Resolved</span><strong id="resolved">0</strong></article></section>
+    <section class="desk"><div class="ticket-column"><div class="list-head"><div class="tabs"><button type="button" class="tab active" data-filter="All">All</button><button type="button" class="tab" data-filter="Open">Open</button><button type="button" class="tab" data-filter="Pending">Pending</button><button type="button" class="tab" data-filter="Resolved">Resolved</button></div><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Search tickets" aria-label="Search tickets"></label></div><div id="ticket-list"></div><p id="empty" class="empty hidden">No tickets match this view.</p></div><section id="ticket-detail" class="detail"><div class="detail-empty"><span>✳</span><h2>Your inbox, in good hands.</h2><p>Select a ticket to see the conversation and update its status.</p></div></section></section>
+  </main>
+  <dialog id="ticket-dialog"><form id="ticket-form" method="dialog" class="dialog-card"><div class="dialog-head"><div><p class="eyebrow">NEW CONVERSATION</p><h2>Create a ticket</h2></div><button id="close-dialog" class="close" type="button" aria-label="Close">×</button></div><label>Customer name<input name="customer" maxlength="70" required placeholder="Customer name"></label><label>Email address<input name="email" type="email" maxlength="120" required placeholder="customer@example.com"></label><label>Subject<input name="subject" maxlength="120" required placeholder="What can we help with?"></label><div class="form-row"><label>Category<select name="category"><option>General</option><option>Billing</option><option>Product</option><option>Shipping</option><option>Account</option></select></label><label>Priority<select name="priority"><option>Normal</option><option>High</option><option>Low</option></select></label></div><label>Message<textarea name="message" rows="4" maxlength="1000" required placeholder="Describe the customer's request..."></textarea></label><button class="primary full" type="submit">Create ticket</button></form></dialog>
+</body>
+</html>

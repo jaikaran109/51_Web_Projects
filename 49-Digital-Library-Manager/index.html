@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Organize your personal library, track what you're reading, and manage loans.">
+  <title>Paperback | Your personal library</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="./"><span class="brand-icon">p</span> paperback</a><div class="header-tools"><span>YOUR LITTLE LIBRARY</span><button id="add-toggle" class="add-button" type="button">＋ Add a book</button></div></header>
+  <main class="wrap">
+    <section class="welcome"><div><p class="eyebrow">A PLACE FOR EVERY STORY</p><h1>Find your next<br><span>favorite chapter.</span></h1><p>All your books, one cozy little corner.</p></div><div class="welcome-art" aria-hidden="true"><span>✦</span><i></i><b>▤</b></div></section>
+    <section class="stats"><article><span class="stat-icon">▤</span><div><strong id="total-count">0</strong><small>books in your library</small></div></article><article><span class="stat-icon lilac">◉</span><div><strong id="reading-count">0</strong><small>currently reading</small></div></article><article><span class="stat-icon peach">↗</span><div><strong id="loan-count">0</strong><small>checked out</small></div></article></section>
+    <form id="book-form" class="book-form hidden"><div class="form-heading"><div><p class="eyebrow">MAKE SOME SHELF SPACE</p><h2>Add a book</h2></div><button id="close-form" type="button" class="close" aria-label="Close form">×</button></div><div class="form-fields"><label>Title<input name="title" maxlength="100" required placeholder="Book title"></label><label>Author<input name="author" maxlength="80" required placeholder="Author name"></label><label>Genre<select name="genre"><option>Fiction</option><option>Non-fiction</option><option>Fantasy</option><option>Memoir</option><option>Design</option><option>Other</option></select></label><label>Shelf<select name="status"><option>Want to read</option><option>Reading</option><option>Finished</option></select></label></div><button class="add-button" type="submit">Add to library</button></form>
+    <section class="library"><div class="library-head"><div><p class="eyebrow">YOUR COLLECTION</p><h2>The bookshelf</h2></div><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Find a book..." aria-label="Find a book"></label></div><div class="filters" role="group" aria-label="Filter books"><button class="filter active" type="button" data-filter="All">All books</button><button class="filter" type="button" data-filter="Reading">Reading</button><button class="filter" type="button" data-filter="Want to read">Want to read</button><button class="filter" type="button" data-filter="Finished">Finished</button><button class="filter" type="button" data-filter="Checked out">Checked out</button></div><div id="book-grid" class="book-grid"></div><p id="empty" class="empty hidden">Nothing on this shelf yet. Add a book to get started.</p></section>
+    <footer>READ A LITTLE. OFTEN.</footer>
+  </main>
+</body>
+</html>

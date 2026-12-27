@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Build small routines, keep streaks, and celebrate progress with a friendly habit tracker.">
+  <title>Daymark | Habits that stick</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="./"><span class="brand-icon">✳</span> daymark</a><span class="today-label" id="today-label"></span><button class="avatar" type="button" aria-label="Your profile">J</button></header>
+  <main class="wrap">
+    <section class="welcome"><div><p class="eyebrow">A FRESH START, EVERY DAY</p><h1>Make today <span>count.</span></h1><p class="muted">Progress isn't all-or-nothing. Show up for one small thing.</p></div><div class="daily-score"><span class="score-ring" id="score-ring"><strong id="score">0%</strong></span><span>Today's progress</span></div></section>
+    <section class="summary"><article><span class="summary-icon">🔥</span><div><strong id="streak-total">0</strong><small>active streaks</small></div></article><article><span class="summary-icon lavender">✦</span><div><strong id="weekly-total">0</strong><small>check-ins this week</small></div></article><article><span class="summary-icon blue">☼</span><div><strong id="habit-total">0</strong><small>habits in your routine</small></div></article></section>
+    <div class="section-head"><div><p class="eyebrow">YOUR ROUTINE</p><h2>One day at a time</h2></div><button id="add-toggle" class="add-button" type="button">＋ New habit</button></div>
+    <form id="habit-form" class="add-form hidden"><label>What do you want to practice?<input name="name" maxlength="55" required placeholder="e.g. Take a morning walk"></label><label>Pick an icon<select name="icon"><option>🌱</option><option>📚</option><option>💧</option><option>🧘</option><option>🏃</option><option>✍️</option><option>🎨</option><option>🌙</option></select></label><button type="submit" class="add-button">Add to routine</button></form>
+    <section id="habit-list" class="habit-list" aria-label="Your daily habits"></section>
+    <section class="week-panel"><div class="section-head"><div><p class="eyebrow">LOOKING BACK</p><h2>This week</h2></div><span class="week-note">Every check-in counts.</span></div><div id="week-grid" class="week-grid"></div></section>
+    <p class="footnote">A habit is a vote for the person you're becoming.</p>
+  </main>
+</body>
+</html>

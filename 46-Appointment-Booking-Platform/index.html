@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Choose a service, see available times, and manage appointments in a friendly booking app.">
+  <title>Goodspace | Book an appointment</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="./"><span class="brand-icon">g</span> goodspace</a><span class="location">⌖ &nbsp; Brooklyn, New York</span></header>
+  <main class="wrap">
+    <section class="intro"><p class="eyebrow">A LITTLE TIME FOR YOU</p><h1>Make room for<br><span>what matters.</span></h1><p>Pick a service and find a time that works. No calls, no waiting.</p><div class="trust"><span>✳ Easy rescheduling</span><span>✳ Friendly local team</span><span>✳ No payment required</span></div></section>
+    <div class="booking-layout">
+      <section class="card booking-card"><div class="card-title"><div><span class="step">01</span><h2>Choose your visit</h2></div><span class="duration">20–60 min</span></div>
+        <form id="booking-form">
+          <label class="field">Service<select name="service" id="service" required><option value="">Choose a service</option><option value="Consultation">First-time consultation · 30 min</option><option value="Wellness session">Wellness session · 60 min</option><option value="Quick check-in">Quick check-in · 20 min</option></select></label>
+          <div class="field-grid"><label class="field">Date<input name="date" id="date" type="date" required></label><label class="field">Your name<input name="name" maxlength="60" autocomplete="name" placeholder="Jamie Lee" required></label></div>
+          <div class="field"><span class="field-label">Available times</span><div id="slots" class="slots" role="group" aria-label="Available appointment times"></div><input type="hidden" name="time" id="selected-time" required></div>
+          <label class="field">Email for your confirmation<input name="email" type="email" autocomplete="email" maxlength="120" placeholder="you@example.com" required></label>
+          <button class="primary" type="submit">Confirm appointment <span>→</span></button>
+          <p id="form-message" class="message" role="status" aria-live="polite"></p>
+          <p class="fine-print">Demo booking only. No real appointment or email will be sent.</p>
+        </form>
+      </section>
+      <aside class="side-column"><section class="quote"><span class="quote-mark">“</span><p>Taking time to look after yourself is always time well spent.</p><small>THE GOODSPACE TEAM</small></section><section class="card appointment-card"><div class="appointment-head"><div><p class="eyebrow">YOUR SCHEDULE</p><h2>Upcoming visits</h2></div><span class="count" id="booking-count">0</span></div><div id="appointments"></div></section></aside>
+    </div>
+    <footer>GOODSPACE STUDIO <span>Appointments made easy.</span></footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Track income, spending, and monthly budgets in one simple personal finance dashboard.">
+  <title>Mintline | Personal Finance</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="./"><span class="brand-mark">m</span> mintline</a><div class="topbar-actions"><span class="saved"><i></i> Saved on this device</span><button id="reset-demo" class="reset-button" type="button">Reset demo</button></div></header>
+  <main class="shell">
+    <aside class="sidebar"><p class="eyebrow">YOUR MONEY</p><a class="nav active" href="#overview">◫ &nbsp; Overview</a><a class="nav" href="#transactions">↕ &nbsp; Transactions</a><a class="nav" href="#budgets">▤ &nbsp; Budgets</a><div class="tip"><span>✦</span><h3>Small steps add up.</h3><p>Keep an eye on your spending and make room for what matters.</p></div><p class="side-foot">MINTLINE · PERSONAL FINANCE</p></aside>
+    <section class="content" id="overview">
+      <div class="heading"><div><p class="eyebrow">YOUR MONTH AT A GLANCE</p><h1>Money, in balance.</h1><p class="muted">A little clarity goes a long way.</p></div><label class="month">Month <input id="month" type="month"></label></div>
+      <section class="stats" aria-label="Monthly totals">
+        <article class="stat balance"><span>Available balance</span><strong id="balance">$0</strong><small>Income minus spending</small></article>
+        <article class="stat"><span>Income</span><strong id="income">$0</strong><small>Money in this month</small></article>
+        <article class="stat"><span>Spent</span><strong id="spent">$0</strong><small>Money out this month</small></article>
+      </section>
+      <div class="columns">
+        <section class="panel" id="transactions"><div class="panel-head"><div><p class="eyebrow">ACTIVITY</p><h2>Transactions</h2></div><button class="button" id="toggle-form" type="button">+ Add transaction</button></div>
+          <form id="transaction-form" class="form hidden">
+            <label>Description<input name="description" required maxlength="60" placeholder="e.g. Grocery shopping"></label>
+            <label>Amount<input name="amount" type="number" min="0.01" step="0.01" required placeholder="0.00"></label>
+            <label>Type<select name="type"><option value="expense">Expense</option><option value="income">Income</option></select></label>
+            <label>Category<select name="category"><option>Food</option><option>Housing</option><option>Transport</option><option>Shopping</option><option>Health</option><option>Salary</option><option>Other</option></select></label>
+            <label>Date<input name="date" type="date" required></label><button class="button submit" type="submit">Save transaction</button>
+          </form>
+          <div class="table-wrap"><table><thead><tr><th>DESCRIPTION</th><th>CATEGORY</th><th>DATE</th><th>AMOUNT</th><th></th></tr></thead><tbody id="transaction-list"></tbody></table></div>
+          <p id="empty-transactions" class="empty hidden">No transactions for this month. Add one to get started.</p>
+        </section>
+        <section class="panel" id="budgets"><div class="panel-head"><div><p class="eyebrow">SPENDING PLAN</p><h2>Monthly budgets</h2></div></div><p class="muted small">Progress updates as you record expenses.</p><div id="budget-list" class="budget-list"></div></section>
+      </div>
+      <p class="disclaimer">Demo app: your data stays in this browser and is not synced to a bank.</p>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ask questions, share answers, and learn together in a welcoming community forum.">
+  <title>Commonroom | Community Q&amp;A</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="./"><span class="brand-mark">c</span> commonroom</a><div class="top-actions"><span class="online"><i></i> Community is active</span><a class="avatar" href="#ask" aria-label="Jump to ask a question">J</a></div></header>
+  <main class="layout">
+    <aside class="sidebar"><p class="eyebrow">COMMUNITY</p><a class="side-link active" href="#questions">⌂ &nbsp; All questions</a><a class="side-link" href="#questions" data-quick="unanswered">◷ &nbsp; Unanswered</a><a class="side-link" href="#ask">＋ &nbsp; Ask a question</a><div class="side-divider"></div><p class="eyebrow">POPULAR TAGS</p><div id="tag-cloud" class="tag-cloud"></div><div class="sidebar-note"><strong>Good questions grow here.</strong><p>Be curious, be kind, and share what you've learned.</p></div></aside>
+    <section class="main">
+      <div class="page-head"><div><p class="eyebrow">A SPACE TO LEARN TOGETHER</p><h1>Community questions</h1><p class="muted">Thoughtful answers from people who've been there.</p></div><a class="ask-button" href="#ask">＋ Ask question</a></div>
+      <form id="ask-form" class="ask-form hidden"><div class="form-title"><div><span class="eyebrow">START A CONVERSATION</span><h2>What would you like to know?</h2></div><button id="close-form" type="button" class="icon-button" aria-label="Close question form">×</button></div><label>Question title<input name="title" required maxlength="120" placeholder="Be specific and imagine you're asking a friend"></label><label>Details<textarea name="body" required maxlength="1000" rows="4" placeholder="Share what you've tried and what you're hoping to figure out..."></textarea></label><div class="form-row"><label>Topic<select name="tag"><option>Design</option><option>Development</option><option>Career</option><option>Learning</option><option>Community</option></select></label><button class="ask-button" type="submit">Post question</button></div></form>
+      <section id="questions" class="question-section"><div class="list-controls"><div class="tabs"><button class="tab active" data-sort="recent" type="button">Recent</button><button class="tab" data-sort="popular" type="button">Popular</button><button class="tab" data-sort="unanswered" type="button">Unanswered</button></div><input id="search" type="search" placeholder="Search questions" aria-label="Search questions"></div><div id="question-list"></div><p id="empty" class="empty hidden">No questions match that search. Try a different phrase or topic.</p></section>
+      <footer>COMMONROOM <span>Curiosity is better shared.</span></footer>
+    </section>
+  </main>
+</body>
+</html>

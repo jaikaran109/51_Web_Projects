@@ -121,6 +121,13 @@ Here are some screenshots of the projects available in this repository.
 | 24 | Student Management System | Node.js, MongoDB | — | Complete |
 | 25 | UI Project Using Tailwind | React, Tailwind CSS | — | Complete |
 | 26 | AI-Powered Smart Food Donation System | React, Node.js, MongoDB | — | Complete |
+| 45 | Personal Finance & Budget Planner | HTML, CSS, JavaScript | [Live Demo](https://jaikaran109.github.io/51_Web_Projects/45-Personal-Finance-Budget-Planner/) | Complete |
+| 46 | Appointment Booking Platform | HTML, CSS, JavaScript | [Live Demo](https://jaikaran109.github.io/51_Web_Projects/46-Appointment-Booking-Platform/) | Complete |
+| 47 | Community Q&A Forum | HTML, CSS, JavaScript | [Live Demo](https://jaikaran109.github.io/51_Web_Projects/47-Community-QA-Forum/) | Complete |
+| 48 | Habit & Goal Tracker | HTML, CSS, JavaScript | [Live Demo](https://jaikaran109.github.io/51_Web_Projects/48-Habit-and-Goal-Tracker/) | Complete |
+| 49 | Digital Library Manager | HTML, CSS, JavaScript | [Live Demo](https://jaikaran109.github.io/51_Web_Projects/49-Digital-Library-Manager/) | Complete |
+| 50 | Customer Support Help Desk | HTML, CSS, JavaScript | [Live Demo](https://jaikaran109.github.io/51_Web_Projects/50-Customer-Support-Help-Desk/) | Complete |
+| 51 | Travel Itinerary Planner | HTML, CSS, JavaScript | [Live Demo](https://jaikaran109.github.io/51_Web_Projects/51-Travel-Itinerary-Planner/) | Complete |
 
 ---
 
@@ -220,6 +227,13 @@ For projects using frameworks or backend technologies, check the individual proj
 ├── 24-Student-Management-System/
 ├── 25-UI-Project-Using-Tailwind/
 ├── 26-AI-Powered-Smart-Food-Donation-Distribution-System/
+├── 45-Personal-Finance-Budget-Planner/
+├── 46-Appointment-Booking-Platform/
+├── 47-Community-QA-Forum/
+├── 48-Habit-and-Goal-Tracker/
+├── 49-Digital-Library-Manager/
+├── 50-Customer-Support-Help-Desk/
+├── 51-Travel-Itinerary-Planner/
 │
 ├── scripts/
 ├── CONTRIBUTING.md
