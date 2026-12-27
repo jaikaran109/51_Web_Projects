@@ -105,7 +105,6 @@ OR
 
 * 🎵 Add sound effects (with a mute toggle)
 * ✨ Add animations
-* 🔄 Reset button
 * 💾 Save the score in `localStorage`
 * 🏆 Best-of-3 / best-of-5 mode
 * 🖼️ Show computer choice visually
